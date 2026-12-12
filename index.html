@@ -3,1251 +3,187 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Анатомия и физиология — 102 вопроса с ответами</title>
+<title>Анатомия и физиология — Подготовка к экзамену</title>
 <style>
-  :root{--primary:#1e5f8e;--primary-dark:#14456a;--bg:#f4f7fa;--card:#fff;--text:#2c3e50;--muted:#7f8c8d;--border:#e1e8ed;--shadow:0 2px 8px rgba(0,0,0,0.08);}
-  *{box-sizing:border-box;margin:0;padding:0;}
-  body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;}
-  header{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;padding:24px 20px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,0.15);position:sticky;top:0;z-index:100;}
-  header h1{font-size:1.5rem;margin-bottom:4px;}
-  header p{font-size:0.9rem;opacity:0.9;}
-  .search-bar{max-width:700px;margin:16px auto 0;position:relative;}
-  .search-bar input{width:100%;padding:12px 16px 12px 44px;border:none;border-radius:30px;font-size:1rem;outline:none;box-shadow:0 2px 6px rgba(0,0,0,0.2);}
-  .search-bar::before{content:'🔍';position:absolute;left:16px;top:50%;transform:translateY(-50%);font-size:1.1rem;}
-  .layout{display:flex;max-width:1400px;margin:0 auto;padding:20px;gap:20px;}
-  aside{width:280px;flex-shrink:0;position:sticky;top:180px;align-self:flex-start;max-height:calc(100vh - 200px);overflow-y:auto;background:var(--card);border-radius:12px;box-shadow:var(--shadow);padding:16px;}
-  aside h3{font-size:0.95rem;color:var(--primary);margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--border);}
-  aside a{display:block;padding:8px 12px;color:var(--text);text-decoration:none;border-radius:6px;font-size:0.88rem;transition:background .2s;margin-bottom:2px;}
-  aside a:hover{background:var(--bg);color:var(--primary);}
-  main{flex:1;min-width:0;}
-  .section-title{background:var(--primary);color:#fff;padding:14px 20px;border-radius:10px;margin:24px 0 12px;font-size:1.1rem;font-weight:600;box-shadow:var(--shadow);}
-  .q-card{background:var(--card);border-radius:10px;margin-bottom:10px;box-shadow:var(--shadow);overflow:hidden;border-left:4px solid var(--primary);transition:transform .15s,box-shadow .15s;}
-  .q-card:hover{transform:translateY(-1px);box-shadow:0 4px 14px rgba(0,0,0,.12);}
-  .q-header{padding:14px 18px;cursor:pointer;display:flex;align-items:flex-start;gap:12px;user-select:none;}
-  .q-number{background:var(--primary);color:#fff;min-width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.85rem;flex-shrink:0;}
-  .q-title{flex:1;font-weight:600;font-size:0.95rem;padding-top:4px;}
-  .q-toggle{color:var(--primary);font-size:1.3rem;font-weight:bold;transition:transform .3s;flex-shrink:0;padding-top:2px;}
-  .q-card.open .q-toggle{transform:rotate(45deg);}
-  .q-answer{max-height:0;overflow:hidden;transition:max-height .5s ease;padding:0 18px;border-top:1px solid var(--border);}
-  .q-card.open .q-answer{max-height:8000px;padding:16px 18px;}
-  .q-answer p{margin-bottom:10px;font-size:0.92rem;}
-  .q-answer ul,.q-answer ol{margin:8px 0 12px 22px;font-size:0.92rem;}
-  .q-answer li{margin-bottom:5px;}
-  .q-answer strong{color:var(--primary-dark);}
-  .progress{position:fixed;bottom:20px;right:20px;background:var(--primary);color:#fff;padding:10px 18px;border-radius:30px;font-size:0.85rem;box-shadow:0 4px 12px rgba(0,0,0,.25);z-index:50;}
-  @media(max-width:900px){.layout{flex-direction:column;padding:10px;}aside{width:100%;position:static;max-height:none;}header h1{font-size:1.2rem;}}
+:root{--primary:#1e5f8e;--primary-dark:#14456a;--bg:#f4f7fa;--card:#fff;--text:#2c3e50;--border:#e1e8ed;--shadow:0 2px 8px rgba(0,0,0,0.08);}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;}
+header{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;padding:24px 20px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,0.15);position:sticky;top:0;z-index:100;}
+header h1{font-size:1.5rem;margin-bottom:4px;}
+header p{font-size:0.9rem;opacity:0.9;}
+.search-bar{max-width:700px;margin:16px auto 0;position:relative;}
+.search-bar input{width:100%;padding:12px 16px 12px 44px;border:none;border-radius:30px;font-size:1rem;outline:none;box-shadow:0 2px 6px rgba(0,0,0,0.2);}
+.search-bar::before{content:'🔍';position:absolute;left:16px;top:50%;transform:translateY(-50%);font-size:1.1rem;}
+.layout{display:flex;max-width:1400px;margin:0 auto;padding:20px;gap:20px;}
+aside{width:280px;flex-shrink:0;position:sticky;top:180px;align-self:flex-start;max-height:calc(100vh - 200px);overflow-y:auto;background:var(--card);border-radius:12px;box-shadow:var(--shadow);padding:16px;}
+aside h3{font-size:0.95rem;color:var(--primary);margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--border);}
+aside a{display:block;padding:8px 12px;color:var(--text);text-decoration:none;border-radius:6px;font-size:0.88rem;transition:background .2s;margin-bottom:2px;}
+aside a:hover{background:var(--bg);color:var(--primary);}
+main{flex:1;min-width:0;}
+.section-title{background:var(--primary);color:#fff;padding:14px 20px;border-radius:10px;margin:24px 0 12px;font-size:1.1rem;font-weight:600;box-shadow:var(--shadow);}
+.q-card{background:var(--card);border-radius:10px;margin-bottom:10px;box-shadow:var(--shadow);overflow:hidden;border-left:4px solid var(--primary);transition:transform .15s,box-shadow .15s;}
+.q-card:hover{transform:translateY(-1px);box-shadow:0 4px 14px rgba(0,0,0,.12);}
+.q-header{padding:14px 18px;cursor:pointer;display:flex;align-items:flex-start;gap:12px;user-select:none;}
+.q-number{background:var(--primary);color:#fff;min-width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.85rem;flex-shrink:0;}
+.q-title{flex:1;font-weight:600;font-size:0.95rem;padding-top:4px;}
+.q-toggle{color:var(--primary);font-size:1.3rem;font-weight:bold;transition:transform .3s;flex-shrink:0;padding-top:2px;}
+.q-card.open .q-toggle{transform:rotate(45deg);}
+.q-answer{max-height:0;overflow:hidden;transition:max-height .5s ease;padding:0 18px;border-top:1px solid var(--border);}
+.q-card.open .q-answer{max-height:35000px;padding:16px 18px;}
+.q-answer p{margin-bottom:10px;font-size:0.92rem;}
+.q-answer ul,.q-answer ol{margin:8px 0 12px 22px;font-size:0.92rem;}
+.q-answer li{margin-bottom:5px;}
+.q-answer strong{color:var(--primary-dark);}
+.q-answer table{width:100%;border-collapse:collapse;margin:10px 0;font-size:0.88rem;}
+.q-answer th,.q-answer td{border:1px solid var(--border);padding:6px 10px;text-align:left;}
+.q-answer th{background:var(--bg);}
+.progress{position:fixed;bottom:20px;right:20px;background:var(--primary);color:#fff;padding:10px 18px;border-radius:30px;font-size:0.85rem;box-shadow:0 4px 12px rgba(0,0,0,.25);z-index:50;}
+@media(max-width:900px){.layout{flex-direction:column;padding:10px;}aside{width:100%;position:static;max-height:none;}header h1{font-size:1.2rem;}}
 </style>
 </head>
 <body>
-
 <header>
   <h1>Анатомия и физиология</h1>
-  <p>Полный сборник развернутых ответов · 102 вопроса · Специальность 5-04-0911-05 «Сестринское дело»</p>
+  <p>Полный сборник ответов · 102 вопроса · Специальность 5-04-0911-05 «Сестринское дело»</p>
   <div class="search-bar"><input type="text" id="searchInput" placeholder="Поиск по вопросам и ответам..."></div>
 </header>
-
 <div class="layout">
   <aside>
     <h3>Разделы</h3>
-    <a href="#s1">1–2. Введение. Клетка</a>
-    <a href="#s2">3–6. Ткани</a>
-    <a href="#s3">7–16. Костная система</a>
-    <a href="#s4">17–24. Мышечная система</a>
-    <a href="#s5">25–36. Пищеварительная</a>
-    <a href="#s6">37–40. Дыхательная</a>
-    <a href="#s7">41–43. Мочевыделительная</a>
-    <a href="#s8">44–48. Половая система</a>
-    <a href="#s9">49–50. Обмен веществ</a>
+    <a href="#s1">1–6. Цитология и ткани</a>
+    <a href="#s2">7–16. Костная система</a>
+    <a href="#s3">17–24. Мышечная система</a>
+    <a href="#s4">25–36. Пищеварительная</a>
+    <a href="#s5">37–40. Дыхательная</a>
+    <a href="#s6">41–48. Мочевая и половая</a>
+    <a href="#s7">49–59. Обмен веществ и эндокринная</a>
+    <a href="#s8">60–70. Кровь и ССС</a>
+    <a href="#s9">71–102. Лимфа, Нервы, Чувства</a>
   </aside>
-
   <main>
+  <div class="section-title" id="s1">Цитология и ткани</div>
+  <div class="q-card"><div class="q-header"><span class="q-number">1</span><span class="q-title">Характеристика предмета «Анатомия и физиология». Методы исследования</span><span class="q-toggle">+</span></div><div class="q-answer"><p><strong>Анатомия человека</strong> — наука о строении и форме организма человека, его органов и систем в связи с их функциями и развитием в процессе эволюции (филогенеза) и индивидуального развития (онтогенеза). <strong>Физиология человека</strong> — наука о процессах жизнедеятельности, функциях клеток, тканей, органов, систем и целостного организма, а также о механизмах их регуляции и приспособления к условиям внешней среды. Обе дисциплины изучают организм в неразрывном единстве формы и функции.</p><p><strong>Методы исследования в анатомии:</strong> На трупном материале (препарирование, распилы по Пирогову, инъекционный, коррозионный, просветление, микроскопия). На живом человеке (антропометрия, соматоскопия, рентгенография/скопия, КТ, МРТ, УЗИ, эндоскопия). <strong>Методы исследования в физиологии:</strong> Наблюдение, острый эксперимент (вивисекция), хронический эксперимент (по Павлову), инструментальные методы (ЭКГ, ЭЭГ), функциональные пробы, лабораторные анализы.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">2</span><span class="q-title">Структурные элементы клетки. Межклеточное вещество. Определение и виды тканей</span><span class="q-toggle">+</span></div><div class="q-answer"><p><strong>Клетка</strong> — элементарная структурно-функциональная и генетическая единица живого организма.</p><p><strong>Структурные элементы:</strong></p><ul><li><strong>Плазмолемма:</strong> фосфолипиды и белки. Функции: барьерная, транспортная, рецепторная.</li><li><strong>Цитоплазма:</strong> гиалоплазма, органеллы, включения.</li><li><strong>Мембранные органеллы:</strong> ЭПС (шероховатая — синтез белка, гладкая — синтез липидов), комплекс Гольджи (сортировка, упаковка), лизосомы (пищеварение), пероксисомы, митохондрии (синтез АТФ).</li><li><strong>Немембранные:</strong> рибосомы (трансляция), клеточный центр (деление), цитоскелет.</li><li><strong>Ядро:</strong> кариолемма, кариоплазма, хроматин, ядрышко (синтез рРНК). Хранение и передача генетической информации.</li></ul><p><strong>Межклеточное вещество:</strong> основной матрикс (вода, гликозаминогликаны) и волокна (коллагеновые, эластические, ретикулярные).</p><p><strong>Ткань</strong> — система клеток и неклеточных структур с общим происхождением и функциями. <strong>Виды:</strong> эпителиальная, соединительная, мышечная, нервная.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">3</span><span class="q-title">Эпителиальная ткань: классификация, функции, связь строения и функции</span><span class="q-toggle">+</span></div><div class="q-answer"><p><strong>Классификация:</strong></p><ul><li><strong>Покровный:</strong> Однослойный плоский (мезотелий, эндотелий), кубический (канальцы почек), призматический (желудок, кишечник), многорядный мерцательный (воздухоносные пути). Многослойный плоский неороговевающий (роговица, пищевод) и ороговевающий (эпидермис). Переходный (мочевыводящие пути).</li><li><strong>Железистый:</strong> экзокринные и эндокринные железы.</li></ul><p><strong>Функции:</strong> защитная, всасывающая, секреторная, выделительная, газообменная.</p><p><strong>Связь строения и функции:</strong> Плотные контакты и минимум межклеточного вещества создают барьер. Базальная мембрана обеспечивает питание (сосудов нет). Полярность клеток (микроворсинки для всасывания, реснички для очищения). Высокая регенерация.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">4</span><span class="q-title">Соединительная ткань: классификация, функции, связь строения и функции</span><span class="q-toggle">+</span></div><div class="q-answer"><p><strong>Классификация:</strong></p><ul><li><strong>Собственно соединительные:</strong> рыхлая (строма, подкожная основа) и плотная (сухожилия, дерма).</li><li><strong>Специальные:</strong> жировая, ретикулярная, слизистая.</li><li><strong>Скелетные:</strong> хрящевая (гиалиновая, эластическая, волокнистая) и костная.</li><li><strong>Жидкие:</strong> кровь и лимфа.</li></ul><p><strong>Функции:</strong> опорно-механическая, трофическая, защитная, пластическая, транспортная.</p><p><strong>Связь строения и функции:</strong> Преобладание межклеточного вещества. Жидкая плазма — транспорт, гель хряща — амортизация, минерализованный матрикс — прочность. Фибробласты (регенерация), макрофаги (защита).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">5</span><span class="q-title">Мышечная ткань: виды, функции, связь строения и функции</span><span class="q-toggle">+</span></div><div class="q-answer"><p><strong>Виды:</strong></p><ul><li><strong>Гладкая:</strong> веретенообразные миоциты. Стенки полых органов. Непроизвольная, медленная.</li><li><strong>Поперечнополосатая скелетная:</strong> многоядерные симпласты, саркомеры. Произвольная, быстрая, мощная.</li><li><strong>Поперечнополосатая сердечная:</strong> кардиомиоциты с вставочными дисками (нексусы). Непроизвольная, автоматия.</li></ul><p><strong>Функции:</strong> двигательная, дыхание, перистальтика, нагнетание крови, терморегуляция.</p><p><strong>Связь строения и функции:</strong> Актин и миозин для сокращения. Вставочные диски объединяют кардиомиоциты. Митохондрии обеспечивают энергию.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">6</span><span class="q-title">Нервная ткань: виды клеток, свойства, функции</span><span class="q-toggle">+</span></div><div class="q-answer"><p><strong>Клетки:</strong></p><ul><li><strong>Нейроны:</strong> тело, дендриты, аксон. Функционально: чувствительные, вставочные, двигательные.</li><li><strong>Нейроглия:</strong> астроциты (барьер), олигодендроциты и шванновские клетки (миелин), эпендимоциты (ликвор), микроглия (фагоцитоз).</li></ul><p><strong>Свойства:</strong> возбудимость, проводимость.</p><p><strong>Связь строения и функции:</strong> Отростки формируют сети. Миелин ускоряет импульс (сальтаторно). Синапсы передают сигнал нейромедиаторами.</p></div></div>
 
-  <!-- РАЗДЕЛ 1 -->
-  <div class="section-title" id="s1">Введение. Клетка</div>
+  <div class="section-title" id="s2">Костная система</div>
+  <div class="q-card"><div class="q-header"><span class="q-number">7</span><span class="q-title">Кости: виды, строение, функции</span><span class="q-toggle">+</span></div><div class="q-answer"><p><strong>Классификация:</strong> Трубчатые (длинные, короткие), губчатые (длинные, короткие, сесамовидные), плоские, смешанные, воздухоносные.</p><p><strong>Строение:</strong> Компактное и губчатое вещество (остеоны, трабекулы). Надкостница (рост в толщину, регенерация). Химический состав: оссеин (упругость) и соли кальция (твердость).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">8</span><span class="q-title">Соединения костей: виды, роль</span><span class="q-toggle">+</span></div><div class="q-answer"><table><tr><th>Группа</th><th>Подвижность</th><th>Виды</th><th>Примеры</th></tr><tr><td>Непрерывные</td><td>Неподвижные</td><td>Фиброзные (связки, швы), хрящевые, костные</td><td>Швы черепа, межпозвоночные диски</td></tr><tr><td>Полусуставы</td><td>Малоподвижные</td><td>Хрящ с узкой щелью</td><td>Лобковый симфиз</td></tr><tr><td>Прерывные</td><td>Подвижные</td><td>Поверхности (хрящ), капсула, полость</td><td>Плечевой, коленный</td></tr></table></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">9</span><span class="q-title">Позвоночный столб и строение позвонков</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Отделы: шейный (7), грудной (12), поясничный (5), крестцовый (5), копчиковый (3-5). Строение: тело, дуга, отростки. Шейные (отверстия в отростках), грудные (реберные ямки), поясничные (массивные). Изгибы: лордозы (шейный, поясничный), кифозы (грудной, крестцовый).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">10</span><span class="q-title">Ребра, грудина и грудная клетка</span><span class="q-toggle">+</span></div><div class="q-answer"><p>12 пар ребер (истинные, ложные, колеблющиеся). Грудина: рукоятка, тело, мечевидный отросток. Верхняя и нижняя апертуры. Формы: коническая, цилиндрическая, плоская.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">11</span><span class="q-title">Кости пояса верхней конечности</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Ключица (трубчатая) и лопатка (плоская, ость, акромион, клювовидный отросток). Грудино-ключичный и акромиально-ключичный суставы.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">12</span><span class="q-title">Кости свободной верхней конечности</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Плечевая (головка, мыщелок), локтевая, лучевая. Кисть (запястье, пясть, фаланги). Плечевой, локтевой, лучезапястный суставы.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">13</span><span class="q-title">Тазовая кость и таз в целом. Половые различия</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Подвздошная, лобковая, седалищная кости. Женский таз шире и ниже, подлобковый угол тупой. Мужской уже и выше.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">14</span><span class="q-title">Кости свободной нижней конечности</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Бедренная (головка, вертелы, мыщелки), надколенник, большеберцовая, малоберцовая. Стопа (предплюсна, плюсна, фаланги).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">15</span><span class="q-title">Кости мозгового отдела черепа</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Лобная, теменная, затылочная, клиновидная, височная, решетчатая. Зубчатые и чешуйчатые швы.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">16</span><span class="q-title">Кости лицевого отдела черепа</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Верхняя челюсть, небная, скуловая, носовая, слезная, нижняя носовая раковина. Непарные: нижняя челюсть, сошник, подъязычная. ВНЧС — единственный сустав.</p></div></div>
 
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">1</span><span class="q-title">Дайте общую характеристику учебному предмету «анатомия и физиология». Систематизируйте методы исследования в анатомии и физиологии.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Анатомия</strong> — наука о строении организма, его органов и систем, их расположении, развитии и возрастных изменениях. <strong>Физиология</strong> — наука о функциях организма, его органов и систем, механизмах их регуляции. Эти дисциплины неразрывно связаны: строение определяет функцию, а функция влияет на строение.</p>
-      <p><strong>Методы исследования в анатомии:</strong></p>
-      <ul>
-        <li><strong>Секционный (вскрытие)</strong> — изучение строения на трупах.</li>
-        <li><strong>Препаровочный</strong> — послойное разъединение тканей инструментами.</li>
-        <li><strong>Эндоскопический</strong> — осмотр полых органов изнутри с помощью приборов (фиброгастроскоп, лапароскоп).</li>
-        <li><strong>Микроскопический</strong> — гистология и цитология.</li>
-        <li><strong>Рентгенологический</strong> — рентгеноскопия и рентгенография (позволяет видеть кости и полые органы с контрастом).</li>
-        <li><strong>Томографический</strong> — КТ, МРТ (послойное изображение).</li>
-        <li><strong>Инъекционный</strong> — заполнение сосудов контрастными веществами.</li>
-        <li><strong>Антропометрический</strong> — измерение тела (рост, вес, окружности).</li>
-      </ul>
-      <p><strong>Методы исследования в физиологии:</strong></p>
-      <ul>
-        <li><strong>Наблюдение</strong> — сбор данных без вмешательства.</li>
-        <li><strong>Острый эксперимент</strong> (вивисекция) — изучение функций с нарушением целостности организма (под наркозом).</li>
-        <li><strong>Хронический эксперимент</strong> — метод И.П. Павлова: наложение фистул, длительное изучение функций (например, слюнной железы) на живом организме.</li>
-        <li><strong>Метод раздражения и удаления</strong> органов (экстирпация).</li>
-        <li><strong>Инструментальные методы</strong> — ЭКГ, ЭЭГ, реография, УЗИ.</li>
-      </ul>
-    </div>
-  </div>
+  <div class="section-title" id="s3">Мышечная система</div>
+  <div class="q-card"><div class="q-header"><span class="q-number">17</span><span class="q-title">Мышца как орган: строение, свойства, классификация</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Брюшко и сухожилия. Фасции, синовиальные влагалища. Возбудимость, сократимость. По форме: длинные, короткие, широкие, круговые. Синергисты и антагонисты.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">18</span><span class="q-title">Мышцы спины</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Поверхностные (трапециевидная, широчайшая, ромбовидные). Глубокие (мышца, выпрямляющая позвоночник).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">19</span><span class="q-title">Мышцы груди</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Большая и малая грудные, подключичная, передняя зубчатая. Межреберные. Диафрагма (главная дыхательная мышца).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">20</span><span class="q-title">Мышцы живота</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Прямая, наружная и внутренняя косые, поперечная. Белая линия, пупочное кольцо, паховый канал.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">21</span><span class="q-title">Мышцы головы: положение, строение, функции и особенности</span><span class="q-toggle">+</span></div><div class="q-answer"><p><strong>Мимические:</strong> не имеют фасций, вплетаются в кожу, вокруг отверстий. Иннервация: лицевой нерв. <strong>Жевательные:</strong> покрыты фасциями, прикрепляются к нижней челюсти. Иннервация: тройничный нерв.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">22</span><span class="q-title">Мышцы шеи: положение, строение, функции и особенности</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Поверхностные (платизма, грудино-ключично-сосцевидная). Над- и подподъязычные. Глубокие (лестничные, предпозвоночные). Фасция шеи (5 листков по Шевкуненко).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">23</span><span class="q-title">Мышцы верхней конечности: положение, строение, функции и особенности</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Плечевой пояс (дельтовидная). Плечо (бицепс, трицепс). Предплечье (сгибатели, разгибатели). Кисть (тенар, гипотенар).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">24</span><span class="q-title">Мышцы нижней конечности: положение, строение, функции и особенности</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Таз (ягодичные, подвздошно-поясничная). Бедро (четырехглавая, приводящие, двуглавая). Голень (трехглавая, передняя большеберцовая). Стопа.</p></div></div>
 
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">2</span><span class="q-title">Охарактеризуйте основные структурные элементы клетки: строение, функции. Дайте понятие о межклеточном веществе. Назовите определение и виды тканей.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Клетка</strong> — структурно-функциональная единица организма. Основные элементы:</p>
-      <ul>
-        <li><strong>Плазматическая мембрана:</strong> фосфолипидный бислой с белками. Функции: барьерная, транспортная (пассивный и активный транспорт), рецепторная.</li>
-        <li><strong>Ядро:</strong> содержит ДНК (хроматин), ядрышко (синтез рРНК) и кариоплазму. Функция: хранение и передача генетической информации, регуляция синтеза белка.</li>
-        <li><strong>Митохондрии:</strong> двумембранные органеллы с кристами. «Энергетические станции», синтез АТФ (клеточное дыхание).</li>
-        <li><strong>Эндоплазматическая сеть (ЭПС):</strong> гранулярная (с рибосомами) — синтез белка; агранулярная (гладкая) — синтез липидов и углеводов, детоксикация.</li>
-        <li><strong>Аппарат Гольджи:</strong> «стопка» мембран. Сортировка, упаковка, выведение веществ; образование лизосом.</li>
-        <li><strong>Лизосомы:</strong> одномембранные пузырьки с гидролазами. Внутриклеточное переваривание.</li>
-        <li><strong>Рибосомы:</strong> синтез белка.</li>
-        <li><strong>Клеточный центр (центриоли):</strong> участие в делении клетки (формирование веретена деления).</li>
-      </ul>
-      <p><strong>Межклеточное вещество</strong> — продукт жизнедеятельности клеток, заполняющий пространство между ними. Состоит из <strong>аморфного (основного) вещества</strong> и <strong>волокон</strong> (коллагеновых, эластических, ретикулярных). Соотношение клеток и межклеточного вещества определяет свойства ткани.</p>
-      <p><strong>Ткань</strong> — исторически сложившаяся общность клеток и межклеточного вещества, объединенных единым происхождением, строением и функциями. <strong>Виды:</strong> эпителиальная, соединительная, мышечная, нервная.</p>
-    </div>
-  </div>
+  <div class="section-title" id="s4">Пищеварительная система</div>
+  <div class="q-card"><div class="q-header"><span class="q-number">25</span><span class="q-title">Полость рта и зубы: строение и связь с функцией</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Преддверие и собственно полость. Зубы: коронка (эмаль), шейка, корень (дентин, цемент, пульпа). 32 постоянных.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">26</span><span class="q-title">Строение языка и связь с функцией</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Корень, тело, верхушка. Сосочки: нитевидные, грибовидные, желобовидные, листовидные. Скелетные и собственные мышцы.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">27</span><span class="q-title">Пищеварение в полости рта. Слюна и слюнные железы</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Амилаза, мальтаза, муцин, лизоцим. Железы: околоушная (серозная), поднижнечелюстная (смешанная), подъязычная (слизистая).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">28</span><span class="q-title">Строение глотки и связь с функцией</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Носоглотка, ротоглотка, гортаноглотка. Слизистая, фиброзная, мышечная оболочки. Миндалины Пирогова-Вальдейера.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">29</span><span class="q-title">Строение пищевода и связь с функцией</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Шейный, грудной, брюшной отделы. 3 сужения. Слизистая, мышечная, адвентиция.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">30</span><span class="q-title">Строение желудка и связь с функцией</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Кардия, дно, тело, привратник. Слизистая (железы: главные, обкладочные, добавочные). Мышечная оболочка (3 слоя).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">31</span><span class="q-title">Желудочный сок: состав, свойства, действие на пищу</span><span class="q-toggle">+</span></div><div class="q-answer"><p>HCl (активирует пепсин, убивает бактерии). Пепсин (расщепляет белки). Муцин (защита). Фактор Касла.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">32</span><span class="q-title">Тонкая кишка: строение стенки. Полостное и пристеночное пищеварение</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Двенадцатиперстная, тощая, подвздошная. Ворсинки. Полостное (в просвете) и пристеночное (на мембране) пищеварение.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">33</span><span class="q-title">Печень: положение, строение и связь с функцией</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Правая и левая доли. Печеночные дольки. Барьерная, желчеобразовательная, обменная функции.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">34</span><span class="q-title">Желчный пузырь и желчь</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Дно, тело, шейка. Желчь: эмульгирует жиры, активирует липазу, всасывание витаминов.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">35</span><span class="q-title">Поджелудочная железа: строение и роль сока</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Головка, тело, хвост. Сок: трипсин, химотрипсин, липаза, амилаза.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">36</span><span class="q-title">Толстая кишка: положение, отделы, строение и связь с функцией</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Слепая, ободочная, прямая. Ленты, гаустры. Всасывание воды, формирование кала, микрофлора.</p></div></div>
 
-  <!-- РАЗДЕЛ 2 -->
-  <div class="section-title" id="s2">Ткани</div>
+  <div class="section-title" id="s5">Дыхательная система</div>
+  <div class="q-card"><div class="q-header"><span class="q-number">37</span><span class="q-title">Строение носа и связь с функцией</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Раковины, ходы, пазухи. Согревание, увлажнение, очищение.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">38</span><span class="q-title">Строение гортани, трахеи и бронхов</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Гортань (хрящи, голосовые связки). Трахея (полукольца). Бронхи (бронхиальное дерево).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">39</span><span class="q-title">Строение легких. Структурно-функциональная единица</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Доли (3 и 2). Ацинус (альвеолы, сурфактант). Газообмен.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">40</span><span class="q-title">Механизмы вдоха и выдоха. Объемы. Регуляция</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Диафрагма, межреберные мышцы. ЖЕЛ (3.5-4.5 л). Дыхательный центр, CO2.</p></div></div>
 
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">3</span><span class="q-title">Дайте характеристику эпителиальной ткани: виды, особенности строения, положение в организме, функции. Аргументируйте особенности строения эпителиальной ткани в связи с выполняемой функцией.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Особенности строения:</strong> клетки (эпителиоциты) плотно прилежат друг к другу, межклеточного вещества очень мало. Располагается на базальной мембране. Полярность клеток (апикальная и базальная части). Отсутствие кровеносных сосудов (питание диффузное через базальную мембрану). Высокая способность к регенерации.</p>
-      <p><strong>Виды:</strong></p>
-      <ul>
-        <li><strong>Однослойный:</strong> плоский (мезотелий, эндотелий), кубический (канальцы почек), цилиндрический (слизистая ЖКТ).</li>
-        <li><strong>Многослойный:</strong> ороговевающий (эпидермис кожи), неороговевающий (роговица, слизистая рта).</li>
-        <li><strong>Железистый:</strong> образует железы внешней и внутренней секреции.</li>
-      </ul>
-      <p><strong>Положение:</strong> выстилает поверхность тела, слизистые оболочки внутренних органов, серозные оболочки (брюшина, плевра, перикард), образует железы.</p>
-      <p><strong>Функции:</strong> защитная (барьер от инфекций и повреждений), всасывающая (кишечник, почечные канальцы), выделительная (потовые, сальные, молочные железы), секреторная (железы), сенсорная (вкусовые почки), газообменная (альвеолы легких).</p>
-      <p><strong>Аргументация:</strong> Плотное прилегание клеток обеспечивает барьерную функцию. Отсутствие сосудов компенсируется быстрой диффузией. Многослойность (кожа) защищает от истирания. Реснички на апикальной поверхности (мерцательный эпителий) обеспечивают продвижение слизи и очищение дыхательных путей.</p>
-    </div>
-  </div>
+  <div class="section-title" id="s6">Мочевая и половая системы</div>
+  <div class="q-card"><div class="q-header"><span class="q-number">41</span><span class="q-title">Строение почек: структурные и структурно-функциональные единицы. Функции почек</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Почка — парный орган бобовидной формы (масса 120–200 г), расположенный забрюшинно на уровне Th XII – L II. Строение: Корковое вещество (наружный слой, заходит между пирамидами — почечные столбы). Мозговое вещество (10–15 почечных пирамид, вершины открываются в малые чашки). Мочевыводящие структуры: малые чашки → большие чашки → почечная лоханка → мочеточник.</p><p>Структурно-функциональная единица — нефрон (около 1 млн в каждой почке): Почечное тельце (сосудистый клубочек + капсула Шумлянского-Боумена). Проксимальный извитой каналец (с щеточной каемкой). Петля нефрона (Генле). Дистальный извитой каналец.</p><p>Функции почек: Выделительная (удаление конечных продуктов обмена, токсинов). Гомеостатическая (водно-солевой и кислотно-щелочной баланс). Эндокринная (ренин, эритропоэтин, кальцитриол). Метаболическая.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">42</span><span class="q-title">Строение мочеточников, мочевого пузыря и мочеиспускательного канала</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Мочеточник (25–30 см): брюшной, тазовый, внутристеночный. 3 сужения. Стенка: слизистая (переходный эпителий), мышечная, адвентиция.</p><p>Мочевой пузырь (объем 250–500 мл): верхушка, тело, дно, шейка. Стенка: слизистая (складки, мочепузырный треугольник), мышечная (детрузор), наружная оболочка.</p><p>Мочеиспускательный канал (уретра): Женская (короткая 3–4 см, прямая). Мужская (длинная 16–22 см, S-образная, 3 части: предстательная, перепончатая, губчатая).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">43</span><span class="q-title">Механизм мочеобразования. Состав, свойства и количество мочи</span><span class="q-toggle">+</span></div><div class="q-answer"><p>3 этапа мочеобразования:</p><ol><li>Клубочковая фильтрация: образуется первичная моча (150–180 л/сут).</li><li>Канальцевая реабсорбция: обратное всасывание 99% воды, глюкозы, аминокислот, солей (облигатная и факультативная). Образуется вторичная моча (1,0–1,8 л/сут).</li><li>Канальцевая секреция: активный транспорт ионов H⁺, K⁺, аммиака, лекарств.</li></ol><p>Свойства вторичной мочи: Количество: 1,0–1,8 л/сут. Цвет: соломенно-желтый (урохром). Прозрачная. Плотность: 1,010–1,025. pH: 5,0–7,0 (слабокислая). Химический состав: 95% вода, 5% сухой остаток (мочевина, мочевая кислота, креатинин, соли). В норме нет белка, глюкозы, кетоновых тел, эритроцитов.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">44</span><span class="q-title">Мужские половые органы: яичко, придаток, семенной пузырек, протоки</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Яичко: парная железа (20–30 г), покрыта белочной оболочкой, разделена на 250–300 долек. В дольках — извитые семенные канальцы (сперматогенез, клетки Сертоли) и интерстициальные клетки Лейдига (тестостерон).</p><p>Придаток яичка: головка, тело, хвост. Место дозревания, накопления сперматозоидов.</p><p>Семявыносящий проток (40–50 см): части — яичковая, канатиковая, паховая, тазовая (с ампулой).</p><p>Семенной пузырек: парная железа (4–5 см), выделяет щелочной секрет с фруктозой (60–70% спермы).</p><p>Семявыбрасывающий проток (2 см): образуется слиянием протока пузырька и ампулы, открывается в уретру.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">45</span><span class="q-title">Мужские половые органы: предстательная и бульбоуретральная железы, половой член, мошонка</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Предстательная железа (простата): мышечно-железистый орган (20 г) под мочевым пузырем. Выделяет секрет (25–30% спермы). Непроизвольный сфинктер.</p><p>Бульбоуретральные (куперовы) железы: выделяют щелочной секрет для нейтрализации мочи в уретре.</p><p>Половой член: корень, тело, головка. Состоит из 2 пещеристых и 1 губчатого тела.</p><p>Мошонка: кожно-мышечный мешок, термостат (температура на 2–3 °C ниже тела).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">46</span><span class="q-title">Женские половые органы: яичник и маточная труба</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Яичник: парная железа (5–8 г). Корковое (фолликулы, желтое тело) и мозговое вещество. Функции: овогенез и выработка эстрогенов и прогестерона.</p><p>Маточная труба (10–12 см): 4 отдела — маточная часть, перешеек, ампула (место оплодотворения), воронка с бахромками.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">47</span><span class="q-title">Женские половые органы: матка и влагалище</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Матка (50–80 г): дно, тело, перешеек, шейка. Стенка: эндометрий, миометрий, периметрий. Функции: менструальная, детородная.</p><p>Влагалище (8–10 см): слизистая (складки, палочки Додерлейна создают кислую среду pH 3.8–4.5), мышечная и адвентициальная оболочки.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">48</span><span class="q-title">Наружные женские половые органы. Овариально-менструальный цикл</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Наружные органы (вульва): лобок, большие и малые половые губы, клитор, преддверие влагалища.</p><p>Овариально-менструальный цикл (28 дней): Менструальная фаза (1–4 день): отторжение эндометрия. Фолликулярная фаза (5–14 день): созревание фолликула, эстрогены. Овуляция на 14-й день. Лютеиновая фаза (15–28 день): желтое тело, прогестерон.</p></div></div>
 
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">4</span><span class="q-title">Дайте характеристику соединительной ткани: виды, особенности строения, положение в организме, функции. Аргументируйте особенности строения соединительной ткани в связи с выполняемой функцией.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Особенности строения:</strong> клеток мало, межклеточного вещества много (волокна + основное вещество). Все виды развиваются из мезенхимы.</p>
-      <p><strong>Виды:</strong></p>
-      <ul>
-        <li><strong>Собственно соединительная:</strong> рыхлая (строма органов, подкожная клетчатка), плотная оформленная (сухожилия, связки) и неоформленная (сетчатый слой дермы).</li>
-        <li><strong>Скелетная:</strong> хрящевая (гиалиновая, эластическая, волокнистая) и костная.</li>
-        <li><strong>Трофическая:</strong> кровь и лимфа.</li>
-      </ul>
-      <p><strong>Положение:</strong> образует строму (каркас) всех органов, связки, сухожилия, фасции, хрящи, кости, жировую ткань, кровь.</p>
-      <p><strong>Функции:</strong> опорно-механическая (каркас, защита), трофическая (обмен веществ, транспорт), защитная (фагоцитоз, антитела), репаративная (заживление ран, рубцы), депонирующая (жир, вода).</p>
-      <p><strong>Аргументация:</strong> Обилие межклеточного вещества обеспечивает опорную и амортизирующую функцию. Наличие эластических и коллагеновых волокон придает прочность и растяжимость. Большое количество кровеносных сосудов в рыхлой ткани обеспечивает питание органов.</p>
-    </div>
-  </div>
+  <div class="section-title" id="s7">Обмен веществ и эндокринная</div>
+  <div class="q-card"><div class="q-header"><span class="q-number">49</span><span class="q-title">Обмен белков: функции, превращение, потребность организма</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Функции: пластическая, каталитическая (ферменты), транспортная, защитная (антитела), сократительная, регуляторная, энергетическая (4,1 ккал/г). Превращение: в ЖКТ до аминокислот → синтез специфических белков → дезаминирование в печени (аммиак → мочевина). Потребность: 80–100 г/сут. 8 незаменимых аминокислот (полноценные белки).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">50</span><span class="q-title">Обмен углеводов: функции, превращение, регуляция уровня глюкозы</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Функции: энергетическая (4,1 ккал/г), запасающая (гликоген), пластическая, защитная. Превращение: в ЖКТ до глюкозы → гликогенез, окисление, липогенез, глюконеогенез. Регуляция глюкозы (норма 3,3–5,5 ммоль/л): Инсулин снижает, контринсулярные гормоны (глюкагон, адреналин, кортизол, СТГ) повышают.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">51</span><span class="q-title">Обмен жиров: значение и суточная потребность</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Значение: энергетическая (9,3 ккал/г), запасающая, пластическая, теплоизоляционная, защитная, регуляторная. Превращение: эмульгирование желчью → расщепление липазой → всасывание в лимфу. Потребность: 80–100 г/сут (30% — растительные масла).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">52</span><span class="q-title">Водно-солевой обмен. Значение минеральных солей и микроэлементов</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Водный обмен: вода 60–65% массы тела. Баланс 2–2,5 л. Регулируется АДГ и альдостероном. Макроэлементы: Na, Cl, K, Ca, P. Микроэлементы: Железо (гемоглобин, анемия), Йод (гормоны щитовидной, зоб).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">53</span><span class="q-title">Сравнительная характеристика витаминов и их биологическая роль</span><span class="q-toggle">+</span></div><div class="q-answer"><table><tr><th>Витамин</th><th>Потребность</th><th>Источники</th><th>Роль и нарушения</th></tr><tr><td><strong>Водорастворимые</strong></td><td></td><td></td><td></td></tr><tr><td>B1 (тиамин)</td><td>1,5–2,0 мг</td><td>Хлеб, крупы, свинина</td><td>Углеводный обмен. Дефицит: бери-бери.</td></tr><tr><td>B2 (рибофлавин)</td><td>1,8–2,5 мг</td><td>Молочные, яйца</td><td>Тканевое дыхание. Дефицит: заеды, дерматит.</td></tr><tr><td>PP (никотиновая)</td><td>15–20 мг</td><td>Мясо, рыба, гречка</td><td>Окислительные реакции. Дефицит: пеллагра.</td></tr><tr><td>B6 (пиридоксин)</td><td>1,8–2,0 мг</td><td>Мясо, орехи</td><td>Обмен аминокислот. Дефицит: дерматит, судороги.</td></tr><tr><td>B12 (цианокобаламин)</td><td>2–3 мкг</td><td>Животные продукты</td><td>Кроветворение. Дефицит: анемия.</td></tr><tr><td>C (аскорбиновая)</td><td>70–100 мг</td><td>Шиповник, цитрусовые</td><td>Антиоксидант, коллаген. Дефицит: цинга.</td></tr><tr><td><strong>Жирорастворимые</strong></td><td></td><td></td><td></td></tr><tr><td>A (ретинол)</td><td>0,8–1,0 мг</td><td>Печень, морковь</td><td>Зрение. Дефицит: куриная слепота.</td></tr><tr><td>D (кальциферол)</td><td>10–15 мкг</td><td>Рыбий жир, кожа (УФ)</td><td>Кальций-фосфор. Дефицит: рахит.</td></tr><tr><td>E (токоферол)</td><td>10–15 мг</td><td>Растительные масла</td><td>Антиоксидант.</td></tr><tr><td>K (филлохинон)</td><td>60–120 мкг</td><td>Шпинат, микрофлора</td><td>Свертывание. Дефицит: кровоточивость.</td></tr></table></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">54</span><span class="q-title">Общая характеристика эндокринных желез. Понятие о гормонах</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Эндокринные железы: не имеют выводных протоков, выделяют гормоны в кровь. Гормоны: высокоактивные вещества дистантного действия. Свойства: высокая активность, специфичность, быстрое разрушение.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">55</span><span class="q-title">Щитовидная и паращитовидная железы</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Щитовидная: T3, T4 (обмен, рост), тиреокальцитонин (снижает кальций). Гипофункция: микседема (взрослые), кретинизм (дети). Гиперфункция: базедова болезнь (зоб, пучеглазие). Паращитовидные: паратгормон (повышает кальций). Гипо: тетания. Гипер: остеопороз.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">56</span><span class="q-title">Гипофиз: положение, строение, гормоны</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Аденогипофиз: СТГ (рост), ТТГ, АКТГ, ФСГ/ЛГ, Пролактин. Нейрогипофиз: АДГ (вазопрессин), окситоцин. Патологии: карликовость/гигантизм/акромегалия, несахарный диабет.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">57</span><span class="q-title">Вилочковая железа и эпифиз</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Тимус: Т-лимфоциты, атрофия к 25 годам. Эпифиз: мелатонин (биоритмы, сон).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">58</span><span class="q-title">Надпочечники</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Кора: альдостерон (Na/K), кортизол (стресс), андрогены. Мозговое: адреналин, норадреналин. Болезнь Аддисона (гипо), Иценко-Кушинга (гипер).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">59</span><span class="q-title">Эндокринная часть поджелудочной железы</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Островки Лангерганса. β-клетки: инсулин (снижает глюкозу). α-клетки: глюкагон (повышает). Гипофункция: сахарный диабет.</p></div></div>
 
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">5</span><span class="q-title">Дайте характеристику мышечной ткани: виды, особенности строения, положение в организме, функции. Аргументируйте особенности строения мышечной ткани в связи с выполняемой функцией.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Особенности строения:</strong> клетки (миоциты) вытянутой формы содержат миофибриллы (сократительные белки актин и миозин). Способны к возбуждению и сокращению.</p>
-      <p><strong>Виды:</strong></p>
-      <ul>
-        <li><strong>Гладкая:</strong> клетки веретенообразной формы с одним ядром, миофибриллы неупорядочены. Сокращается медленно, непроизвольно. Локализуется в стенках полых органов (ЖКТ, мочевой пузырь, кровеносные сосуды).</li>
-        <li><strong>Поперечнополосатая скелетная:</strong> длинные многоядерные волокна, миофибриллы образуют поперечную исчерченность. Сокращается быстро, произвольно (под контролем сознания). Локализуется в скелетных мышцах (40-50% массы тела).</li>
-        <li><strong>Поперечнополосатая сердечная:</strong> клетки (кардиомиоциты) с центральным ядром, исчерченностью, соединены вставочными дисками. Сокращается непроизвольно, обладает автоматией. Локализуется в сердце.</li>
-      </ul>
-      <p><strong>Функции:</strong> движение тела и органов, поддержание позы, перемещение крови и пищи, теплообразование (сократительный термогенез).</p>
-      <p><strong>Аргументация:</strong> Наличие миофибрилл — основа сократимости. Многоядерность скелетных волокон позволяет быстро наращивать мышечную массу и силу. Вставочные диски в сердечной мышце обеспечивают проведение импульса и синхронное сокращение камер сердца.</p>
-    </div>
-  </div>
+  <div class="section-title" id="s8">Кровь и ССС</div>
+  <div class="q-card"><div class="q-header"><span class="q-number">60</span><span class="q-title">Кровь: состав, свойства и функции</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Плазма (55–60%) и форменные элементы. Плазма: вода 90-92%, белки (альбумины, глобулины, фибриноген), глюкоза, соли. Свойства: pH 7.35–7.45, осмотическое давление. Функции: транспортная, защитная, гомеостатическая, терморегуляторная.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">61</span><span class="q-title">Форменные элементы крови: строение, количество, функции</span><span class="q-toggle">+</span></div><div class="q-answer"><table><tr><th>Показатель</th><th>Эритроциты</th><th>Лейкоциты</th><th>Тромбоциты</th></tr><tr><td>Строение</td><td>Безъядерные, двояковогнутые. Гемоглобин.</td><td>Ядерные. Гранулоциты и агранулоциты.</td><td>Безъядерные пластинки.</td></tr><tr><td>Норма</td><td>М: 4.0–5.5 х 10¹²/л, Ж: 3.7–4.7 х 10¹²/л</td><td>4.0–9.0 х 10⁹/л</td><td>180–320 х 10⁹/л</td></tr><tr><td>Функции</td><td>Дыхательная (O₂ и CO₂).</td><td>Защитная (фагоцитоз, антитела).</td><td>Свертывание (гемостаз).</td></tr></table></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">62</span><span class="q-title">Свертывание крови: сущность, стадии, роль противосвертывающей системы</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Свертывание (гемокоагуляция) — переход фибриногена в фибрин. Участвуют 13 плазменных факторов (I — фибриноген, II — протромбин, III — тканевой тромбопластин, IV — Ca²⁺).</p><p>Стадии: 1) Образование протромбиназы (3–5 мин). 2) Образование тромбина (2–5 сек). 3) Образование фибрина (2–5 сек). Посткоагуляционная фаза: ретракция и фибринолиз.</p><p>Противосвертывающая система: гепарин, антитромбин III. Ограничивает зону тромбообразования.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">63</span><span class="q-title">Группы крови. Роль резус-фактора при переливании крови</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Система АВ0: I (0) — α и β; II (А) — β; III (В) — α; IV (АВ) — нет. Резус-фактор (Rh): у 85% есть (Rh+), у 15% нет (Rh−). При переливании Rh+ Rh− → выработка антител, при повторном → гемотрансфузионный шок. При беременности возможен резус-конфликт (гемолитическая болезнь новорожденных).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">64</span><span class="q-title">Общая характеристика ССС. Строение артерий, вен, капилляров</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Стенка сосудов (3 оболочки): интима (эндотелий), медиа (гладкие мышцы, эластин), адвентиция (соединительная ткань). Артерии: толстая стенка, высокое давление. Вены: тонкая стенка, клапаны (особенно на нижних конечностях). Капилляры: один слой эндотелия, обмен веществ.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">65</span><span class="q-title">Сердце: положение, строение стенки, камеры, клапаны, функция</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Положение: переднее нижнее средостение. Стенка: эндокард, миокард (толще в левом желудочке), эпикард. Перикард с жидкостью. Камеры: 2 предсердия, 2 желудочка. Клапаны: створчатые (трехстворчатый и митральный), полулунные (аортальный и легочного ствола).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">66</span><span class="q-title">Кровоснабжение сердца. Границы сердца</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Кровоснабжение: правая и левая венечные артерии от аорты. Отток в венечный синус. Границы: верхняя (III ребро), правая (1-1.5 см от грудины), нижняя (V ребро), левая (к верхушке).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">67</span><span class="q-title">Фазы сердечного цикла</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Цикл 0.8 с. Систола предсердий (0.1 с). Систола желудочков (0.33 с: напряжение и изгнание). Диастола (0.47 с: расслабление и наполнение).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">68</span><span class="q-title">Тоны сердца</span><span class="q-toggle">+</span></div><div class="q-answer"><p>I тон (систолический) — захлопывание створчатых клапанов. II тон (диастолический) — захлопывание полулунных клапанов. Точки: верхушка, 2-е межреберье справа/слева, мечевидный отросток, точка Боткина-Эрба.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">69</span><span class="q-title">Проводящая система сердца. Роль автоматии</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Синусно-предсердный узел (1-й порядок), АВ-узел (2-й), пучок Гиса и волокна Пуркинье. Автоматия — способность генерировать импульсы самостоятельно.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">70</span><span class="q-title">Малый круг кровообращения</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Правый желудочек → легочной ствол → легочные артерии → капилляры → легочные вены → левое предсердие. Газообмен.</p></div></div>
 
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">6</span><span class="q-title">Дайте характеристику нервной ткани: особенности строения, виды клеток, свойства и функции. Аргументируйте особенности строения нервной ткани в связи с выполняемой функцией.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Строение:</strong> состоит из нейронов и нейроглии. Нейрон имеет тело, дендриты (короткие ветвящиеся отростки, воспринимают импульс) и аксон (длинный отросток, передает импульс). Нейроглия (опорные клетки) выполняет трофическую, защитную, барьерную функции.</p>
-      <p><strong>Виды нейронов:</strong> чувствительные (афферентные), двигательные (эфферентные), вставочные (ассоциативные). По количеству отростков: униполярные, биполярные, мультиполярные.</p>
-      <p><strong>Свойства:</strong> возбудимость (способность реагировать на раздражение) и проводимость (способность проводить возбуждение).</p>
-      <p><strong>Функции:</strong> восприятие раздражений, переработка, хранение и передача информации, регуляция работы всех органов и систем, интеграция организма в единое целое.</p>
-      <p><strong>Аргументация:</strong> Наличие отростков позволяет передавать импульс на большие расстояния. Синапсы (места контактов) обеспечивают передачу сигнала от одной клетки к другой с помощью медиаторов. Нейроглия изолирует нейроны и обеспечивает их питание.</p>
-    </div>
-  </div>
-
-  <!-- РАЗДЕЛ 3 -->
-  <div class="section-title" id="s3">Костная система</div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">7</span><span class="q-title">Выделите и обобщите отличительные особенности костей: виды, особенности строения, локализация, функции.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Строение:</strong> Кость как орган состоит из <strong>компактного</strong> (наружный слой, прочность) и <strong>губчатого</strong> (внутренний слой, перекладины) вещества. Структурная единица — <strong>остеон</strong>. Снаружи покрыта <strong>надкостницей</strong> (рост в толщину, регенерация). Внутри — <strong>костный мозг</strong> (красный — кроветворный, желтый — жировой). За счет эпифизов (концов) кость растет в длину.</p>
-      <p><strong>Классификация по форме:</strong></p>
-      <ul>
-        <li><strong>Трубчатые:</strong> длинные (бедренная, плечевая, кости предплечья и голени), короткие (фаланги пальцев, пястные, плюсневые). Имеют диафиз (тело) и эпифизы.</li>
-        <li><strong>Губчатые:</strong> короткие (позвонки, кости запястья, предплюсны), сесамовидные (надколенник, гороховидная).</li>
-        <li><strong>Плоские:</strong> кости черепа, лопатка, тазовая кость, <strong>грудина</strong>.</li>
-        <li><strong>Смешанные:</strong> кости основания черепа, ключица, челюсти.</li>
-      </ul>
-      <p><strong>Локализация:</strong> образуют скелет (опорно-двигательный аппарат).</p>
-      <p><strong>Функции:</strong> опорная (каркас тела), защитная (череп, грудная клетка, таз), двигательная (рычаги для мышц), минеральный депо (кальций, фосфор), кроветворная (красный костный мозг).</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">8</span><span class="q-title">Систематизируйте различные соединения костей: виды, локализация, отличительные особенности. Оцените роль соединений костей.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>1. Непрерывные (фиброзные, синдесмозы)</strong> — между костями нет полости. Прочные, малоподвижные.</p>
-      <ul>
-        <li><strong>Связки, мембраны:</strong> между костями, не участвующими в движении.</li>
-        <li><strong>Швы:</strong> кости черепа.</li>
-        <li><strong>Вколачивание:</strong> зубы в альвеолах.</li>
-      </ul>
-      <p><strong>2. Полусуставы (хрящевые, синхондрозы)</strong> — соединение через хрящ. Прочные, но с небольшой подвижностью (амортизация).</p>
-      <ul>
-        <li><strong>Межпозвоночные диски</strong>, грудина, <strong>лобковый симфиз</strong>.</li>
-      </ul>
-      <p><strong>3. Прерывные (синовиальные, суставы)</strong> — подвижные. Имеют <strong>обязательные элементы:</strong></p>
-      <ul>
-        <li><strong>Суставные поверхности</strong> (покрытые гиалиновым хрящом, снижающим трение).</li>
-        <li><strong>Суставная капсула</strong> (фиброзная оболочка).</li>
-        <li><strong>Суставная полость</strong> (герметичная щель с синовиальной жидкостью, смазывающей и питающей хрящ).</li>
-        <li><strong>Вспомогательные:</strong> связки, мениски, диски, синовиальные сумки.</li>
-      </ul>
-      <p><strong>Роль:</strong> обеспечивают прочность, амортизацию толчков, подвижность (движение частей тела), защиту.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">9</span><span class="q-title">Дайте общую характеристику позвоночного столба: положение, особенности строения, соединения, функции, изгибы. Охарактеризуйте особенности строения и соединения позвонков.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Положение:</strong> от основания черепа до таза. Отделы: шейный (7 позвонков), грудной (12), поясничный (5), крестцовый (5 сросшихся), копчиковый (4-5).</p>
-      <p><strong>Строение позвонка:</strong> тело (опорная часть), дуга (образует позвоночное отверстие для спинного мозга), отростки (остистый, поперечные, суставные).</p>
-      <p><strong>Особенности:</strong> шейные (I - атлант без тела, II - осевой с зубом). Грудные (имеют реберные ямки). Поясничные (массивные).</p>
-      <p><strong>Соединения:</strong> тела — межпозвоночные диски (синхондрозы). Дуги — суставы. Отростки — связки (передняя и задняя продольные, межостистые, желтые).</p>
-      <p><strong>Функции:</strong> опора, защита спинного мозга, амортизация, движение (сгибание, разгибание, наклоны, вращение).</p>
-      <p><strong>Изгибы:</strong> <strong>лордоз</strong> (шейный, поясничный — изгиб кпереди), <strong>кифоз</strong> (грудной, крестцовый — кзади). Изгибы пружинят при ходьбе, беге, прыжках.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">10</span><span class="q-title">Охарактеризуйте особенности строения и соединения ребер и грудины. Дайте общую характеристику строения грудной клетки: формы, стенки, отверстия.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Грудина:</strong> плоская кость. Части: рукоятка, тело, мечевидный отросток. Имеет вырезки для ключиц и ребер.</p>
-      <p><strong>Ребра:</strong> 12 пар. Строение: головка, шейка, бугорок, тело. <strong>Группы:</strong> истинные (1-7, соединяются с грудиной), ложные (8-10, соединяются с хрящом вышележащего ребра), колеблющиеся (11-12, свободно лежат в мышцах).</p>
-      <p><strong>Соединения:</strong> с позвонками (суставы головки и реберно-поперечный), с грудиной (1 ребро — синхондроз, 2-7 — грудино-реберные суставы).</p>
-      <p><strong>Грудная клетка:</strong> образована грудным отделом позвоночника, 12 парами ребер, грудиной.</p>
-      <ul>
-        <li><strong>Верхняя апертура (отверстие):</strong> ограничена I грудным позвонком, I ребром, рукояткой грудины. Пропускает пищевод, трахею, сосуды.</li>
-        <li><strong>Нижняя апертура:</strong> ограничена XII позвонком, XII ребром, реберными дугами, мечевидным отростком. Закрыта диафрагмой.</li>
-        <li><strong>Формы:</strong> коническая (нормостеническая), цилиндрическая (гиперстеническая), плоская (астеническая).</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">11</span><span class="q-title">Охарактеризуйте особенности строения и соединения костей пояса верхней конечности.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Лопатка:</strong> плоская кость треугольной формы. Части: реберная (передняя) и дорсальная (задняя) поверхности, 3 края (верхний, медиальный, латеральный), 3 угла. На латеральном углу — суставная впадина для плечевой кости. Ость лопатки заканчивается акромионом. Клювовидный отросток.</p>
-      <p><strong>Ключица:</strong> S-образно изогнутая трубчатая кость. Части: тело, грудинный конец (утолщен), акромиальный конец (уплощен).</p>
-      <p><strong>Соединения:</strong></p>
-      <ul>
-        <li><strong>Грудино-ключичный сустав:</strong> между грудинным концом ключицы и рукояткой грудины. Единственный сустав, соединяющий пояс верхней конечности со скелетом туловища.</li>
-        <li><strong>Акромиально-ключичный сустав:</strong> между акромиальным концом ключицы и акромионом лопатки.</li>
-        <li>Лопатка соединяется с ребрами и позвоночником только через мышцы.</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">12</span><span class="q-title">Охарактеризуйте особенности строения и соединения костей свободной верхней конечности.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Плечевая кость:</strong> длинная трубчатая. Проксимальный эпифиз: головка, анатомическая шейка, большой и малый бугорки, хирургическая шейка (место переломов). Диафиз: борозда лучевого нерва. Дистальный эпифиз: блок (для локтевой), головка мыщелка (для лучевой), надмыщелки.</p>
-      <p><strong>Кости предплечья:</strong></p>
-      <ul>
-        <li><strong>Локтевая:</strong> локтевой и венечный отростки, блоковидная вырезка (проксимально); головка, шиловидный отросток (дистально).</li>
-        <li><strong>Лучевая:</strong> головка, шейка, бугристость (проксимально); суставная поверхность, шиловидный отросток (дистально).</li>
-      </ul>
-      <p><strong>Кости кисти:</strong> запястье (8 губчатых костей в 2 ряда), пясть (5 коротких трубчатых), фаланги пальцев (большой палец — 2, остальные — по 3).</p>
-      <p><strong>Соединения:</strong> Плечевой сустав (шаровидный), Локтевой сустав (сложный, блоковидный), Лучезапястный (эллипсовидный), а также межзапястные, запястно-пястные, пястно-фаланговые и межфаланговые суставы.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">13</span><span class="q-title">Охарактеризуйте особенности строения и соединения тазовой кости. Дайте общую характеристику строения таза: образование, функции, соединение костей, половые различия.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Тазовая кость:</strong> до 16 лет состоит из 3 костей (подвздошной, лобковой, седалищной), затем срастаются в области вертлужной впадины.</p>
-      <ul>
-        <li><strong>Подвздошная:</strong> тело, крыло, гребень, передние и задние ости, ушковидная поверхность.</li>
-        <li><strong>Лобковая:</strong> тело, верхняя и нижняя ветви, лобковый симфиз.</li>
-        <li><strong>Седалищная:</strong> тело, ветвь, седалищный бугор, седалищная ость.</li>
-      </ul>
-      <p><strong>Таз в целом:</strong> образован тазовыми костями, крестцом, копчиком. Делится на большой и малый таз (пограничная линия). Функции: опора для туловища, защита органов малого таза, участие в родах.</p>
-      <p><strong>Соединения:</strong> крестцово-подвздошные суставы (сзади), лобковый симфиз (спереди).</p>
-      <p><strong>Половые различия:</strong> Женский таз шире, ниже, крылья подвздошных костей развернуты, мыс выступает меньше, лобковый угол тупой (90-100°). Мужской таз уже, выше, лобковый угол острый (70-75°). Размеры женского таза имеют значение в акушерстве (истинная конъюгата 11 см).</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">14</span><span class="q-title">Охарактеризуйте особенности строения и соединения костей свободной нижней конечности.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Бедренная кость:</strong> самая длинная. Проксимальный эпифиз: головка, шейка, большой и малый вертелы, межвертельные линии. Диафиз: шероховатая линия. Дистальный эпифиз: медиальный и латеральный мыщелки, надмыщелки, подколенная ямка.</p>
-      <p><strong>Кости голени:</strong></p>
-      <ul>
-        <li><strong>Большеберцовая:</strong> мыщелки, межмыщелковое возвышение, бугристость, медиальная лодыжка.</li>
-        <li><strong>Малоберцовая:</strong> головка, латеральная лодыжка.</li>
-      </ul>
-      <p><strong>Кости стопы:</strong> предплюсна (7 костей: таранная, пяточная, кубовидная, ладьевидная, 3 клиновидные), плюсна (5), фаланги (2-3).</p>
-      <p><strong>Соединения:</strong></p>
-      <ul>
-        <li><strong>Тазобедренный сустав:</strong> чашеобразный, многоосный.</li>
-        <li><strong>Коленный сустав:</strong> мыщелковый, имеет мениски и связки (внутрисуставные).</li>
-        <li><strong>Голеностопный сустав:</strong> блоковидный.</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">15</span><span class="q-title">Охарактеризуйте особенности строения и соединения костей мозгового отдела черепа.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Кости мозгового черепа:</strong> непарные (затылочная, клиновидная, лобная, решетчатая) и парные (теменная, височная).</p>
-      <ul>
-        <li><strong>Затылочная:</strong> большое затылочное отверстие, мыщелки (соединение с атлантом), чешуя, гребни.</li>
-        <li><strong>Клиновидная:</strong> тело с турецким седлом (гипофиз), большие и малые крылья, крыловидные отростки.</li>
-        <li><strong>Лобная:</strong> чешуя (лобные бугры), глазничные части, носовая часть (лобная пазуха).</li>
-        <li><strong>Височная:</strong> чешуйчатая, барабанная, каменистая части (пирамида). Содержит органы слуха и равновесия.</li>
-        <li><strong>Теменная:</strong> 4-угольная пластинка.</li>
-        <li><strong>Решетчатая:</strong> участвует в образовании полости носа.</li>
-      </ul>
-      <p><strong>Соединения:</strong> непрерывные — зубчатые, чешуйчатые и плоские швы. Исключение: нижняя челюсть (височно-нижнечелюстной сустав).</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">16</span><span class="q-title">Охарактеризуйте особенности строения и соединения костей лицевого отдела черепа.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Кости лицевого черепа:</strong> парные (верхняя челюсть, небная, скуловая, носовая, слезная, нижняя носовая раковина) и непарные (нижняя челюсть, сошник, подъязычная кость).</p>
-      <ul>
-        <li><strong>Верхняя челюсть:</strong> тело, лобный, скуловой, альвеолярный, небный отростки. Содержит верхнечелюстную пазуху.</li>
-        <li><strong>Нижняя челюсть:</strong> тело (подбородочный выступ, альвеолы) и ветви (венечный и мыщелковый отростки). Единственная подвижная кость черепа.</li>
-        <li><strong>Скуловая:</strong> образует скулу, соединяется с височной, лобной и верхней челюстью.</li>
-        <li><strong>Сошник:</strong> участвует в образовании перегородки носа.</li>
-      </ul>
-      <p><strong>Соединения:</strong> швы. <strong>Височно-нижнечелюстной сустав</strong> (парный, комбинированный, блоковидный, с внутрисуставным диском) — обеспечивает движение нижней челюсти (жевание, речь).</p>
-    </div>
-  </div>
-
-  <!-- РАЗДЕЛ 4 -->
-  <div class="section-title" id="s4">Мышечная система</div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">17</span><span class="q-title">Дайте характеристику мышцы, как органа: строение скелетной мышцы, свойства, функции. Систематизируйте различные виды мышц по форме, строению и функции.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Строение скелетной мышцы:</strong> состоит из мышечного брюшка (поперечнополосатая ткань) и сухожилий (плотная соединительная ткань). Мышечные волокна собраны в пучки, покрытые соединительнотканными оболочками (эндомизий, перимизий, эпимизий). В мышце проходят сосуды и нервы.</p>
-      <p><strong>Свойства:</strong> возбудимость, сократимость, эластичность, растяжимость.</p>
-      <p><strong>Функции:</strong> движение тела и его частей, поддержание позы, перемещение веществ (перистальтика), участие в дыхании, мимике, речи, теплообразовании.</p>
-      <p><strong>Виды мышц:</strong></p>
-      <ul>
-        <li><strong>По форме:</strong> веретенообразные, лентовидные, круговые (сфинктеры), зубчатые.</li>
-        <li><strong>По направлению волокон:</strong> прямые, косые, поперечные, циркулярные.</li>
-        <li><strong>По функции:</strong> сгибатели, разгибатели, приводящие, отводящие, вращатели (пронаторы, супинаторы), подниматели, опускатели, сжиматели, напрягатели.</li>
-        <li><strong>По числу головок:</strong> двуглавые, трехглавые, четырехглавые.</li>
-        <li><strong>По положению:</strong> поверхностные, глубокие.</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">18</span><span class="q-title">Охарактеризуйте мышцы спины: положение, строение и функции. Выделите отличительные особенности.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Поверхностные мышцы:</strong> трапециевидная (движение лопатки, наклон головы), широчайшая (приведение плеча, дыхание), большая и малая ромбовидные (приближают лопатку к позвоночнику), задняя верхняя и нижняя зубчатые (дыхание), ременные мышцы головы и шеи.</p>
-      <p><strong>Глубокие мышцы:</strong> мышца, выпрямляющая позвоночник (разгибание, удержание равновесия), длиннейшая, остистая, полуостистая, многораздельные, мышцы подзатылочной группы.</p>
-      <p><strong>Функции:</strong> удержание туловища в вертикальном положении, разгибание и вращение позвоночника, движение лопатки и плеча, участие в акте дыхания.</p>
-      <p><strong>Отличительные особенности:</strong> поверхностные мышцы крупные, участвуют в движении конечностей; глубокие мышцы многосегментные, обеспечивают статику (позу) и мелкие движения.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">19</span><span class="q-title">Охарактеризуйте мышцы груди: положение, строение и функции. Выделите отличительные особенности.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Поверхностные мышцы:</strong> большая грудная (движение плеча, дыхание), малая грудная (тянет лопатку вперед и вниз), подключичная (движение ключицы), передняя зубчатая (движение лопатки).</p>
-      <p><strong>Глубокие мышцы:</strong> наружные и внутренние межреберные (дыхание), подреберные, поперечная мышца груди, мышцы, поднимающие ребра.</p>
-      <p><strong>Диафрагма:</strong> куполообразная мышца, разделяющая грудную и брюшную полости. Имеет сухожильный центр и три отверстия: пищеводное, аортальное, нижней полой вены. Главная дыхательная мышца.</p>
-      <p><strong>Функции:</strong> движение верхней конечности, участие в дыхании (вдох и выдох), создание внутрибрюшного давления.</p>
-      <p><strong>Отличительные особенности:</strong> диафрагма является единственной мышцей, разделяющей полости; межреберные мышцы обеспечивают дыхательные движения грудной клетки.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">20</span><span class="q-title">Охарактеризуйте мышцы живота: положение, строение и функции. Выделите отличительные особенности.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Передняя группа:</strong> прямая мышца живота (сгибание туловища), пирамидальная мышца.</p>
-      <p><strong>Боковая группа:</strong> наружная косая (вращение туловища), внутренняя косая, поперечная мышца (сжимает брюшную стенку).</p>
-      <p><strong>Задняя группа:</strong> квадратная мышца поясницы (наклон в сторону).</p>
-      <p><strong>Строение:</strong> широкие мышцы имеют апоневрозы, которые переплетаются и образуют <strong>белую линию</strong> живота и <strong>влагалище прямой мышцы</strong>. В центре белой линии находится пупочное кольцо.</p>
-      <p><strong>Функции:</strong> поддержание органов брюшной полости, участие в движении туловища, образование брюшного пресса (акт дефекации, родов, кашля, чихания).</p>
-      <p><strong>Отличительные особенности:</strong> мышцы образуют брюшной пресс, их сокращение повышает внутрибрюшное давление, что важно для опускания диафрагмы при выдохе.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">21</span><span class="q-title">Охарактеризуйте мышцы головы: положение, строение и функции. Выделите отличительные особенности.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Мимические мышцы:</strong> тонкие, прикрепляются к костям и коже, лишены фасций. Сосредоточены вокруг естественных отверстий (рот, глаза, нос, уши). Функция: мимика, речь, жевание. Примеры: затылочно-лобная, круговая мышца глаза, круговая мышца рта, мышца, поднимающая угол рта, щечная.</p>
-      <p><strong>Жевательные мышцы:</strong> массивные, прикрепляются к костям. Функция: движение нижней челюсти (жевание). Примеры: жевательная, височная, латеральная и медиальная крыловидные.</p>
-      <p><strong>Отличительные особенности:</strong> мимические мышцы иннервируются лицевым нервом (VII пара), жевательные — тройничным (V пара). Мимические мышцы не имеют фасций и прикрепляются к коже.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">22</span><span class="q-title">Охарактеризуйте мышцы шеи: положение, строение и функции. Выделите отличительные особенности.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Поверхностные:</strong> подкожная мышца (натягивает кожу), грудино-ключично-сосцевидная (наклон и поворот головы).</p>
-      <p><strong>Надподъязычные:</strong> двубрюшная, челюстно-подъязычная, подбородочно-подъязычная, шилоподъязычная. Функция: опускают нижнюю челюсть, поднимают подъязычную кость.</p>
-      <p><strong>Подподъязычные:</strong> грудино-подъязычная, грудино-щитовидная, щитоподъязычная, лопаточно-подъязычная. Функция: опускают подъязычную кость и гортань.</p>
-      <p><strong>Глубокие:</strong> передняя, средняя, задняя лестничные (дыхание, наклон шеи), длинная мышца шеи, передняя и латеральная прямые мышцы головы.</p>
-      <p><strong>Отличительные особенности:</strong> тесное расположение с крупными сосудами и нервами (сонная артерия, яремная вена, блуждающий нерв). Лестничные мышцы участвуют в дыхании.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">23</span><span class="q-title">Охарактеризуйте мышцы верхней конечности: положение, строение и функции. Выделите отличительные особенности.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Мышцы плечевого пояса:</strong> дельтовидная (отведение плеча), надостная и подостная (вращение), малая и большая круглые, подлопаточная.</p>
-      <p><strong>Мышцы плеча:</strong></p>
-      <ul>
-        <li>Передняя группа (сгибатели): двуглавая, клювовидно-плечевая, плечевая.</li>
-        <li>Задняя группа (разгибатели): трехглавая, локтевая.</li>
-      </ul>
-      <p><strong>Мышцы предплечья:</strong> передняя группа (сгибатели и пронаторы), задняя группа (разгибатели и супинаторы).</p>
-      <p><strong>Мышцы кисти:</strong> мышцы возвышения большого пальца (тенар), возвышения мизинца (гипотенар), средняя группа (червеобразные, межкостные).</p>
-      <p><strong>Отличительные особенности:</strong> мышцы кисти обеспечивают тонкие дифференцированные движения (захват, письмо). Мышцы предплечья действуют на кисть и пальцы.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">24</span><span class="q-title">Охарактеризуйте мышцы нижней конечности: положение, строение и функции. Выделите отличительные особенности.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Мышцы таза:</strong> подвздошно-поясничная (сгибание бедра), большая, средняя, малая ягодичные (разгибание, отведение), грушевидная, запирательные.</p>
-      <p><strong>Мышцы бедра:</strong></p>
-      <ul>
-        <li>Передняя группа: портняжная, четырехглавая (разгибание голени).</li>
-        <li>Задняя группа: полусухожильная, полуперепончатая, двуглавая (сгибание голени).</li>
-        <li>Медиальная группа: приводящие мышцы.</li>
-      </ul>
-      <p><strong>Мышцы голени:</strong> передняя (разгибатели стопы), задняя (трехглавая мышца — икроножная и камбаловидная; сгибатели), латеральная (малоберцовые).</p>
-      <p><strong>Мышцы стопы:</strong> мышцы тыла и подошвы.</p>
-      <p><strong>Отличительные особенности:</strong> мышцы нижних конечностей массивные, выдерживают большую статическую нагрузку (вес тела). Трехглавая мышца голени — сильнейший сгибатель стопы.</p>
-    </div>
-  </div>
-
-  <!-- РАЗДЕЛ 5 -->
-  <div class="section-title" id="s5">Пищеварительная система</div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">25</span><span class="q-title">Охарактеризуйте особенности строения полости рта, зубов. Аргументируйте особенности строения в связи с выполняемой функцией.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Полость рта:</strong> начальный отдел ЖКТ. Делится на преддверие (между губами/щеками и зубами) и собственно полость рта (ограничена твердым/мягким небом, диафрагмой рта). Слизистая покрыта многослойным плоским неороговевающим эпителием.</p>
-      <p><strong>Зубы:</strong> 32 постоянных. Части: коронка (выступает), шейка (скрыта десной), корень (в альвеоле). Ткани: эмаль (самая твердая), дентин, цемент, пульпа (сосуды, нервы).</p>
-      <ul>
-        <li><strong>Резцы</strong> (8) — откусывание.</li>
-        <li><strong>Клыки</strong> (4) — разрывание.</li>
-        <li><strong>Премоляры</strong> (8) и <strong>Моляры</strong> (12) — перетирание.</li>
-      </ul>
-      <p><strong>Функции:</strong> механическая обработка пищи, формирование пищевого комка, речь, эстетика.</p>
-      <p><strong>Аргументация:</strong> Твердая эмаль защищает зуб от стирания. Разная форма зубов соответствует их функции (резцы плоские для откусывания, моляры бугристые для перетирания). Пульпа обеспечивает питание и иннервацию зуба.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">26</span><span class="q-title">Охарактеризуйте особенности строения языка. Аргументируйте особенности строения в связи с выполняемой функцией.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Строение:</strong> мышечный орган, покрытый слизистой. Части: корень (прикреплен к подъязычной кости), тело, верхушка. Верхняя поверхность — спинка. На спинке находятся <strong>сосочки:</strong> нитевидные (тактильная чувствительность), грибовидные, желобовидные, листовидные (вкусовая чувствительность). На корне — язычная миндалина.</p>
-      <p><strong>Мышцы:</strong> скелетные (подбородочно-язычная, шилоязычная, подъязычно-язычная) и собственные (изменяют форму).</p>
-      <p><strong>Функции:</strong> оценка вкуса, перемешивание пищи со слюной, формирование комка, глотание, артикуляция речи.</p>
-      <p><strong>Аргументация:</strong> Множество вкусовых сосочков позволяют оценить качество пищи. Высокая подвижность языка обеспечивает перемешивание и продвижение пищи. Язычная миндалина выполняет иммунную защиту.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">27</span><span class="q-title">Оцените роль пищеварения в полости рта. Дайте характеристику слюны: состав, свойства, действие на пищу. Дайте сравнительную характеристику слюнных желез: виды, строение, положение и протоки.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Роль пищеварения в полости рта:</strong> механическое измельчение, смачивание, формирование комка, начальный гидролиз углеводов, бактерицидное действие, всасывание некоторых веществ.</p>
-      <p><strong>Слюна:</strong> вязкая, мутная, слабощелочная (pH 5,8-7,4). Состав: вода (99,5%), муцин (вязкость), ферменты (амилаза, мальтаза), лизоцим (бактерицид), соли. За сутки 0,5-2 л.</p>
-      <p><strong>Слюнные железы:</strong></p>
-      <ul>
-        <li><strong>Околоушные:</strong> самые крупные, лежат спереди и ниже ушной раковины. Вырабатывают белковый секрет. Проток открывается в преддверии рта (у 2-го моляра).</li>
-        <li><strong>Поднижнечелюстные:</strong> под нижней челюстью. Смешанный секрет. Проток на подъязычном сосочке.</li>
-        <li><strong>Подъязычные:</strong> под языком. Слизистый секрет. Протоки открываются на подъязычной складке.</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">28</span><span class="q-title">Охарактеризуйте особенности строения глотки: положение, отделы, строение стенки. Аргументируйте особенности строения в связи с выполняемой функцией.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Положение:</strong> от основания черепа до VI-VII шейного позвонка. Мышечная трубка, перекрест дыхательного и пищеварительного путей.</p>
-      <p><strong>Отделы:</strong> носоглотка (только дыхание), ротоглотка (дыхание и пищеварение), гортаноглотка (переход в пищевод).</p>
-      <p><strong>Стенка:</strong> слизистая (мерцательный эпителий в носоглотке, плоский — в остальных), фиброзная, мышечная (сжиматели и подниматели).</p>
-      <p><strong>Лимфоидное кольцо Пирогова-Вальдейера:</strong> глоточная, трубные, язычная, небные миндалины.</p>
-      <p><strong>Функции:</strong> проведение воздуха и пищи, защитная (миндалины), согревание и очищение воздуха.</p>
-      <p><strong>Аргументация:</strong> Наличие мерцательного эпителия в носоглотке очищает воздух. Миндалины обеззараживают пищу и воздух. Мышечная оболочка обеспечивает акт глотания.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">29</span><span class="q-title">Охарактеризуйте особенности строения пищевода: положение, отделы, строение стенки. Аргументируйте особенности строения в связи с выполняемой функцией.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Положение:</strong> от глотки до желудка. Длина 25-30 см.</p>
-      <p><strong>Отделы:</strong> шейный (2-3 см), грудной (самый длинный, в заднем средостении), брюшной (2-3 см).</p>
-      <p><strong>Сужения:</strong> 3 сужения (глоточное, аортальное, диафрагмальное).</p>
-      <p><strong>Стенка:</strong> слизистая (продольные складки), подслизистая, мышечная (2 слоя: циркулярный и продольный), адвентиция.</p>
-      <p><strong>Функция:</strong> активное проведение пищевого комка.</p>
-      <p><strong>Аргументация:</strong> Продольные складки слизистой облегчают продвижение пищи. Мышечная оболочка обеспечивает перистальтику (волнообразное сокращение). Сужения являются местами задержки пищи при нарушениях.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">30</span><span class="q-title">Охарактеризуйте особенности строения желудка: положение, отделы, строение стенки. Аргументируйте особенности строения в связи с выполняемой функцией.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Положение:</strong> в верхней части брюшной полости, под диафрагмой. Емкость 1,5-4 л.</p>
-      <p><strong>Отделы:</strong> кардиальная часть (вход), дно, тело, пилорическая часть (выход).</p>
-      <p><strong>Стенка:</strong></p>
-      <ul>
-        <li>Слизистая: складки, поля, ямочки. Железы: кардиальные (слизь), фундальные (главные — пепсиноген, обкладочные — HCl, добавочные — слизь), пилорические (слизь, гастрин).</li>
-        <li>Подслизистая.</li>
-        <li>Мышечная: 3 слоя (продольный, циркулярный, косой).</li>
-        <li>Серозная (брюшина).</li>
-      </ul>
-      <p><strong>Функции:</strong> депо пищи, механическая обработка, химическая обработка (HCl, пепсин), всасывание (вода, алкоголь), бактерицидная.</p>
-      <p><strong>Аргументация:</strong> Складки увеличивают поверхность. Три слоя мышц обеспечивают перемешивание. Соляная кислота обеззараживает пищу и активирует ферменты. Слизь защищает стенку от самопереваривания.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">31</span><span class="q-title">Дайте характеристику желудочного сока: состав, свойства, действие на пищу.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Состав:</strong> вода (97-98%), соляная кислота (HCl) — 0,5%, ферменты (пепсин, гастриксин, реннин у детей), муцин (слизь), минеральные соли.</p>
-      <p><strong>Свойства:</strong> бесцветная прозрачная жидкость, кислая (pH 0,9-1,5). За сутки 1,5-2 л.</p>
-      <p><strong>Действие на пищу:</strong></p>
-      <ul>
-        <li>HCl денатурирует белки, активирует пепсиноген, створаживает молоко, убивает микробы, стимулирует моторику.</li>
-        <li>Пепсин расщепляет белки до полипептидов (оптимум pH 1,5-2,0).</li>
-        <li>Реннин (у детей) створаживает молоко.</li>
-        <li>Муцин защищает слизистую.</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">32</span><span class="q-title">Охарактеризуйте особенности строения тонкой кишки: положение, отделы, строение стенки. Дайте сравнительную характеристику полостного и пристеночного пищеварения в тонкой кишке.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Положение:</strong> от желудка до толстой кишки. Длина 5-7 м.</p>
-      <p><strong>Отделы:</strong> двенадцатиперстная (подкова), тощая, подвздошная.</p>
-      <p><strong>Стенка:</strong> слизистая (циркулярные складки, ворсинки, микроворсинки — увеличивают площадь всасывания до 200 м²; крипты), мышечная (2 слоя), серозная.</p>
-      <p><strong>Полостное пищеварение:</strong> происходит в просвете кишки за счет ферментов поджелудочного и кишечного соков. Расщепляет крупные молекулы.</p>
-      <p><strong>Пристеночное (мембранное):</strong> происходит на поверхности микроворсинок, где фиксированы ферменты. Завершает гидролиз до мономеров. Отличается стерильностью и высокой скоростью.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">33</span><span class="q-title">Охарактеризуйте особенности строения печени: положение, строение. Аргументируйте особенности строения в связи с выполняемой функцией.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Положение:</strong> в брюшной полости, в правом подреберье, под диафрагмой. Масса 1,5 кг.</p>
-      <p><strong>Строение:</strong> доли (правая, левая, квадратная, хвостатая). Покрыта фиброзной капсулой и брюшиной. Структурная единица — <strong>печеночная долька</strong> (гепатоциты, центральная вена, желчные капилляры). В ворота входят воротная вена и печеночная артерия, выходит печеночная вена.</p>
-      <p><strong>Функции:</strong> пищеварительная (выработка желчи), барьерная (обезвреживание токсинов), метаболическая (синтез белков, гликогена, липидов), депонирующая (гликоген, витамины, железо), кроветворная (депо крови, разрушение эритроцитов).</p>
-      <p><strong>Аргументация:</strong> Воротная вена приносит кровь от кишечника, что позволяет печени фильтровать вредные вещества. Гепатоциты обладают высокой ферментативной активностью для синтеза и обезвреживания.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">34</span><span class="q-title">Опишите строение желчного пузыря. Дайте характеристику желчи: состав, свойства. Оцените роль желчи в пищеварении в двенадцатиперстной кишке.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Желчный пузырь:</strong> полый орган (дно, тело, шейка) на нижней поверхности печени. Резервуар для желчи. Протоки: пузырный, общий печеночный, общий желчный.</p>
-      <p><strong>Желчь:</strong> горькая, желто-зеленая, слабощелочная. Состав: вода, желчные кислоты, пигменты (билирубин), холестерин, лецитин. Суточное количество 500-600 мл.</p>
-      <p><strong>Роль в двенадцатиперстной кишке:</strong></p>
-      <ul>
-        <li>Эмульгирует жиры (дробит на капли), увеличивая площадь действия липазы.</li>
-        <li>Активирует ферменты поджелудочного сока.</li>
-        <li>Стимулирует перистальтику кишечника.</li>
-        <li>Усиливает всасывание жирорастворимых витаминов.</li>
-        <li>Обладает бактерицидным действием.</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">35</span><span class="q-title">Охарактеризуйте особенности строения поджелудочной железы: положение, отделы, строение. Оцените роль поджелудочного сока в пищеварении в двенадцатиперстной кишке.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Положение:</strong> забрюшинно, позади желудка. Отделы: головка, тело, хвост.</p>
-      <p><strong>Строение:</strong> дольчатое. <strong>Экзокринная часть (99%)</strong> вырабатывает сок, <strong>эндокринная</strong> (островки Лангерганса) — гормоны.</p>
-      <p><strong>Поджелудочный сок:</strong> бесцветный, щелочной (pH 7,8-8,4). Ферменты:</p>
-      <ul>
-        <li><strong>Протеолитические:</strong> трипсин, химотрипсин (расщепляют белки).</li>
-        <li><strong>Липолитические:</strong> липаза (расщепляет жиры).</li>
-        <li><strong>Амилолитические:</strong> амилаза (расщепляет углеводы).</li>
-        <li><strong>Нуклеазы.</strong></li>
-      </ul>
-      <p><strong>Роль:</strong> Обеспечивает расщепление всех видов питательных веществ (белков, жиров, углеводов) в двенадцатиперстной кишке в щелочной среде, создаваемой желчью и соком.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">36</span><span class="q-title">Охарактеризуйте особенности строения толстой кишки: положение, отделы, строение стенки. Аргументируйте особенности строения в связи с выполняемой функцией.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Положение:</strong> конечный отдел ЖКТ. Длина 1,5-2 м.</p>
-      <p><strong>Отделы:</strong> слепая кишка с червеобразным отростком (аппендикс), ободочная (восходящая, поперечная, нисходящая, сигмовидная), прямая кишка.</p>
-      <p><strong>Строение стенки:</strong> слизистая (крипты, нет ворсинок), мышечная (образует ленты и гаустры), серозная (жировые привески). Илеоцекальный клапан.</p>
-      <p><strong>Функции:</strong> всасывание воды и electrolytes, формирование кала, брожение и гниение с участием микрофлоры (синтез витаминов K, B), выведение.</p>
-      <p><strong>Аргументация:</strong> Отсутствие ворсинок снижает всасывание. Наличие микрофлоры обеспечивает расщепление клетчатки и синтез витаминов. Гаустры способствуют продвижению и накоплению кала.</p>
-    </div>
-  </div>
-
-  <!-- РАЗДЕЛ 6 -->
-  <div class="section-title" id="s6">Дыхательная система</div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">37</span><span class="q-title">Охарактеризуйте особенности строения носа. Аргументируйте особенности строения в связи с выполняемой функцией.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Строение:</strong> наружный нос (корень, спинка, крылья) и полость носа, разделенная перегородкой. На боковых стенках 3 носовые раковины, образующие 3 носовых хода. Дыхательная и обонятельная области.</p>
-      <p><strong>Функции:</strong> проведение воздуха, очищение (слизь, реснички), увлажнение, согревание (обилие сосудов), обоняние, защитная (чихание).</p>
-      <p><strong>Аргументация:</strong> Раковины создают завихрения воздуха для лучшего контакта со слизистой. Богатая капиллярная сеть согревает воздух. Мерцательный эпителий и слизь очищают от пыли. В верхнем носовом ходе расположены обонятельные рецепторы.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">38</span><span class="q-title">Охарактеризуйте особенности строения гортани, трахеи и бронхов. Аргументируйте особенности строения в связи с выполняемой функцией.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Гортань:</strong> уровень IV-VI шейных позвонков. Хрящи: непарные (щитовидный — кадык, перстневидный, надгортанник) и парные (черпаловидные, рожковидные, клиновидные). Голосовые связки. Полость в форме песочных часов.</p>
-      <p><strong>Трахея:</strong> трубка 8,5-15 см, скелет из 16-20 хрящевых полуколец (открыты сзади, где прилегает пищевод). Бифуркация на уровне V грудного позвонка.</p>
-      <p><strong>Бронхи:</strong> главные (правый шире и короче), долевые, сегментарные, бронхиолы. Стенка содержит хрящ и гладкие мышцы.</p>
-      <p><strong>Функции:</strong> проведение воздуха, голосообразование (гортань), очищение (мерцательный эпителий), защита (кашель).</p>
-      <p><strong>Аргументация:</strong> Хрящи предотвращают спадение дыхательных путей. Голосовые связки колеблются при выдохе, создавая звук. Перепончатая часть трахеи позволяет пищевому комку проходить по пищеводу.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">39</span><span class="q-title">Охарактеризуйте особенности строения легких: положение, строение структурно-функциональной единицы легкого. Аргументируйте особенности строения в связи с выполняемой функцией.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Положение:</strong> в грудной полости, покрыты плеврой. Правое легкое — 3 доли, левое — 2 (место для сердца).</p>
-      <p><strong>Структурно-функциональная единица — ацинус:</strong> разветвление концевой бронхиолы на дыхательные бронхиолы, альвеолярные ходы и альвеолы. Альвеолы (600-700 млн) оплетены капиллярами, изнутри покрыты сурфактантом. Площадь газообмена 40-120 м².</p>
-      <p><strong>Функции:</strong> газообмен (O₂ и CO₂), участие в обмене веществ, фильтрация крови, депо крови.</p>
-      <p><strong>Аргументация:</strong> Огромное количество альвеол создает огромную площадь для диффузии газов. Тонкая стенка альвеолы и капилляра (1 слой клеток) обеспечивает быстрый газообмен. Сурфактант не дает альвеолам спадаться при выдохе.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">40</span><span class="q-title">Охарактеризуйте механизмы вдоха и выдоха. Дайте характеристику объемов легочного воздуха: жизненная емкость легких, дыхательный объем, резервные объемы вдоха и выдоха, остаточный объем. Оцените роль механизмов регуляции дыхания в газообмене.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Вдох (активный):</strong> сокращение диафрагмы и наружных межреберных мышц → увеличение объема грудной клетки → давление в плевральной щели падает → легкие растягиваются → воздух засасывается.</p>
-      <p><strong>Выдох (пассивный в покое):</strong> расслабление мышц → спадение грудной клетки → давление повышается → воздух выходит. При форсированном выдохе работают внутренние межреберные мышцы и мышцы живота.</p>
-      <p><strong>Объемы:</strong></p>
-      <ul>
-        <li><strong>Дыхательный (ДО):</strong> 300-700 мл.</li>
-        <li><strong>Резервный вдоха (РОвд):</strong> 1500-2000 мл.</li>
-        <li><strong>Резервный выдоха (РОвыд):</strong> 1500-2000 мл.</li>
-        <li><strong>Остаточный (ОО):</strong> 1000-1500 мл.</li>
-        <li><strong>ЖЕЛ</strong> = ДО + РОвд + РОвыд (3,5-4,8 л у мужчин).</li>
-      </ul>
-      <p><strong>Регуляция:</strong> дыхательный центр продолговатого мозга, хеморецепторы (главный стимул — повышение CO₂ в крови), кора (произвольная регуляция). Обеспечивает постоянство газового состава крови.</p>
-    </div>
-  </div>
-
-  <!-- РАЗДЕЛ 7 -->
-  <div class="section-title" id="s7">Мочевыделительная система</div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">41</span><span class="q-title">Охарактеризуйте особенности строения почек: структурные и структурно-функциональные единицы почки. Опишите функции почек.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Положение:</strong> забрюшинно, на уровне XII грудного — II поясничного позвонков. Правая ниже левой. Масса 150 г.</p>
-      <p><strong>Строение:</strong> покрыта капсулами (фиброзная, жировая). Корковое и мозговое вещество (пирамиды). Почечная пазуха (чашечки, лоханка). Ворота почки.</p>
-      <p><strong>Структурно-функциональная единица — нефрон</strong> (около 1 млн):</p>
-      <ul>
-        <li><strong>Почечное тельце:</strong> капсула Шумлянского-Боумена + клубочек капилляров.</li>
-        <li><strong>Проксимальный извитой каналец.</strong></li>
-        <li><strong>Петля Генле.</strong></li>
-        <li><strong>Дистальный извитой каналец.</strong></li>
-        <li><strong>Собирательная трубка.</strong></li>
-      </ul>
-      <p><strong>Функции:</strong> мочеобразование и выделение продуктов обмена, регуляция водно-солевого баланса, поддержание артериального давления (ренин), кислотно-щелочного равновесия, стимуляция эритропоэза (эритропоэтин).</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">42</span><span class="q-title">Охарактеризуйте особенности строения мочеточников, мочевого пузыря и мочеиспускательного канала.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Мочеточники:</strong> парные трубки 30-35 см. Части: брюшная, тазовая, внутристенная. Стенка: слизистая, мышечная (перистальтика), адвентиция.</p>
-      <p><strong>Мочевой пузырь:</strong> непарный орган. Части: верхушка, тело, дно, шейка. Стенка: слизистая (складки, треугольник без складок), мышечная (детрузор), серозная. Функция: накопление и выведение мочи.</p>
-      <p><strong>Мочеиспускательный канал (уретра):</strong> у мужчин длинная (18-20 см), 3 части (простатическая, перепончатая, губчатая). У женщин короткая (3-4 см), прямая. Функция: выведение мочи.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">43</span><span class="q-title">Охарактеризуйте механизм мочеобразования. Дайте характеристику мочи: состав, свойства и количество мочи.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Механизм (3 фазы):</strong></p>
-      <ol>
-        <li><strong>Фильтрация</strong> (в почечных тельцах): под давлением крови из клубочка в капсулу фильтруется плазма без белков и клеток. Образуется <strong>первичная моча</strong> (170-180 л/сут).</li>
-        <li><strong>Реабсорбция</strong> (в канальцах): обратное всасывание воды, глюкозы, аминокислот, солей. Образуется <strong>вторичная моча</strong> (1,5-2 л/сут).</li>
-        <li><strong>Секреция</strong> (в канальцах): активный транспорт ненужных веществ (ионы K, H, лекарства) из крови в мочу.</li>
-      </ol>
-      <p><strong>Моча:</strong> 1-2 л в сутки. Цвет соломенно-желтый (пигмент урохром), прозрачность, pH 5-7 (слабокислая). Плотность 1,015-1,025. Состав: 95% вода, мочевина, мочевая кислота, креатинин, соли. В норме нет белка, сахара, эритроцитов.</p>
-    </div>
-  </div>
-
-  <!-- РАЗДЕЛ 8 -->
-  <div class="section-title" id="s8">Половая система</div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">44</span><span class="q-title">Охарактеризуйте особенности строения мужских половых органов: яичка, придатка яичка, семенного пузырька, семявыносящего и семявыбрасывающего протоков.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Яичко:</strong> парная железа (15-25 г). В белочной оболочке, дольки с извитыми канальцами (сперматогенез) и клетками Лейдига (тестостерон).</p>
-      <p><strong>Придаток:</strong> головка, тело, хвост. Место дозревания и накопления сперматозоидов.</p>
-      <p><strong>Семенные пузырьки:</strong> парные железы. Вырабатывают секрет с фруктозой (энергия для спермиев), входит в состав спермы.</p>
-      <p><strong>Семявыносящий проток:</strong> трубка 40-50 см, части (яичковая, паховая, тазовая). Проводит сперму к уретре.</p>
-      <p><strong>Семявыбрасывающий проток:</strong> образуется при слиянии протока семенного пузырька и семявыносящего протока, открывается в уретру.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">45</span><span class="q-title">Охарактеризуйте особенности строения мужских половых органов: предстательной железы, бульбоуретральной железы, полового члена и мошонки.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Предстательная железа (простата):</strong> мышечно-железистый орган (20 г) под мочевым пузырем. Охватывает уретру. Секрет разжижает сперму, нейтрализует кислую среду, обеспечивает подвижность сперматозоидов. Играет роль сфинктера.</p>
-      <p><strong>Бульбоуретральные (Куперовы) железы:</strong> парные, с горошину. Секрет увлажняет уретру и нейтрализует остатки мочи.</p>
-      <p><strong>Половой член:</strong> головка, тело, корень. Состоит из двух пещеристых тел и одного губчатого. Крайняя плоть. Функции: выведение мочи и спермы, копуляция.</p>
-      <p><strong>Мошонка:</strong> кожно-мышечный мешок. Функция: поддержание температуры ниже температуры тела (34-35°C) для нормального сперматогенеза.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">46</span><span class="q-title">Охарактеризуйте особенности строения женских половых органов: яичника и маточной трубы.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Яичник:</strong> парная железа (5-8 г) в малом тазу. Слои: корковый (фолликулы на разных стадиях, желтое тело) и мозговой (сосуды). Функции: овогенез (созревание яйцеклеток) и гормональная (эстрогены, прогестерон).</p>
-      <p><strong>Маточная труба:</strong> парная, 10-12 см. Части: маточная (в матке), перешеек, ампула, воронка с бахромками. Слизистая с мерцательным эпителием. Функция: захват яйцеклетки, обеспечение транспорта, место оплодотворения.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">47</span><span class="q-title">Охарактеризуйте особенности строения женских половых органов: матки и влагалища.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Матка:</strong> полый мышечный орган (груша). Части: дно, тело, шейка. Стенка: эндометрий (слизистая, отторгается при менструации), миометрий (мощная мышца), периметрий (брюшина). Функции: вынашивание плода, участие в родах, менструация.</p>
-      <p><strong>Влагалище:</strong> растяжимая трубка (8-10 см). Стенка: слизистая (многослойный плоский эпителий, складки, кислая среда за счет палочек Додерлейна), мышечная, адвентиция. Функции: половой акт, родовой канал, выделение менструальной крови.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">48</span><span class="q-title">Охарактеризуйте особенности строения женских половых органов: больших и малых половых губ, клитора и преддверия влагалища. Дайте характеристику овариально-менструального цикла.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Наружные органы:</strong></p>
-      <ul>
-        <li><strong>Большие половые губы:</strong> кожные складки с жировой тканью.</li>
-        <li><strong>Малые половые губы:</strong> тонкие складки, ограничивают преддверие.</li>
-        <li><strong>Клитор:</strong> гомолог полового члена, состоит из пещеристых тел, богат рецепторами (орган чувств).</li>
-        <li><strong>Преддверие влагалища:</strong> пространство, где открываются уретра, влагалище и железы (бартолиновы).</li>
-      </ul>
-      <p><strong>Овариально-менструальный цикл (28 дней):</strong></p>
-      <ol>
-        <li><strong>Менструальная фаза</strong> (1-4 дня): отторжение эндометрия, кровотечение.</li>
-        <li><strong>Фолликулярная (пролиферативная) фаза</strong> (5-14 дней): созревание фолликула, выработка эстрогенов, рост эндометрия. На 14-й день — <strong>овуляция</strong>.</li>
-        <li><strong>Лютеиновая (секреторная) фаза</strong> (15-28 дней): образование желтого тела (прогестерон), подготовка эндометрия к имплантации. Если оплодотворения нет — желтое тело погибает, начинается менструация.</li>
-      </ol>
-    </div>
-  </div>
-
-  <!-- РАЗДЕЛ 9 -->
-  <div class="section-title" id="s9">Обмен веществ</div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">49</span><span class="q-title">Охарактеризуйте обмен белков: функции, превращение белков в организме. Аргументируйте потребность в белках организма.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Функции:</strong> пластическая (строительный материал), ферментативная (все ферменты), защитная (антитела), транспортная (гемоглобин), энергетическая (1 г = 4,1 ккал).</p>
-      <p><strong>Превращение:</strong> В ЖКТ белки расщепляются до аминокислот. Всасываются в кровь, поступают в печень и ткани для синтеза специфических белков. В печени происходит дезаминирование (отщепление NH₂) → аммиак превращается в мочевину и выводится почками.</p>
-      <p><strong>Потребность:</strong> 80-100 г/сут. Белки делятся на полноценные (животные, содержат все незаменимые аминокислоты) и неполноценные (растительные). Незаменимые аминокислоты не синтезируются в организме, обязательно должны поступать с пищей для роста и восстановления тканей.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">50</span><span class="q-title">Охарактеризуйте обмен углеводов: функции, превращение углеводов в организме. Опишите механизм регуляции постоянного уровня глюкозы в крови.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Функции:</strong> энергетическая (1 г = 4,1 ккал, главный источник для мозга), пластическая, резервная (гликоген).</p>
-      <p><strong>Превращение:</strong> В ЖКТ расщепляются до глюкозы. Глюкоза всасывается в кровь. Избыток откладывается в печени и мышцах в виде гликогена. При голодании гликоген расщепляется до глюкозы. Избыток углеводов превращается в жиры.</p>
-      <p><strong>Регуляция глюкозы:</strong> Норма 3,3-5,5 ммоль/л.</p>
-      <ul>
-        <li><strong>Инсулин</strong> (гормон поджелудочной железы) — единственный гормон, СНИЖАЮЩИЙ глюкозу (усиливает транспорт в клетки, синтез гликогена).</li>
-        <li><strong>Глюкагон, адреналин, кортизол, СТГ</strong> — ПОВЫШАЮТ глюкозу (расщепляют гликоген).</li>
-      </ul>
-      <p>Благодаря этому механизму поддерживается постоянный уровень сахара в крови.</p>
-    </div>
-  </div>
+  <div class="section-title" id="s9">Лимфа, Нервы, Чувства (71–102)</div>
+  <div class="q-card"><div class="q-header"><span class="q-number">71</span><span class="q-title">Артерии большого круга кровообращения: аорта и ее ветви</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Аорта: восходящая (венечные), дуга (плечеголовной ствол, левая сонная, левая подключичная), нисходящая (грудная и брюшная). Брюшная делится на общие подвздошные артерии.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">72</span><span class="q-title">Артерии шеи и головы</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Общая сонная артерия делится на наружную (лицо, шея) и внутреннюю (мозг, глаз). Позвоночные артерии.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">73</span><span class="q-title">Артерии верхней конечности</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Подмышечная → плечевая → лучевая и локтевая. Ладонные дуги.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">74</span><span class="q-title">Грудная аорта</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Париетальные: межреберные. Висцеральные: бронхиальные, пищеводные, перикардиальные.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">75</span><span class="q-title">Брюшная аорта</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Непарные: чревный ствол, верхняя и нижняя брыжеечные. Парные: почечные, надпочечниковые, яичковые.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">76</span><span class="q-title">Подвздошные артерии</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Общая → наружная и внутренняя. Внутренняя кровоснабжает органы таза.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">77</span><span class="q-title">Артерии нижней конечности</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Бедренная → подколенная → передняя и задняя большеберцовые. Тыльная артерия стопы.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">78</span><span class="q-title">Верхняя полая вена</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Из плечеголовных вен. Притоки: внутренняя яремная, подключичная, непарная вена.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">79</span><span class="q-title">Нижняя полая вена</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Из общих подвздошных. Притоки: поясничные, почечные, печеночные.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">80</span><span class="q-title">Воротная вена</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Собирает кровь от ЖКТ в печень. Образуется из верхней брыжеечной, селезеночной и нижней брыжеечной вен.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">81</span><span class="q-title">Лимфатические протоки</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Грудной проток (3/4 тела) и правый лимфатический проток (1/4 тела).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">82</span><span class="q-title">Лимфатические узлы</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Фильтрация лимфы, иммунная функция. Группы: шейные, подмышечные, паховые.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">83</span><span class="q-title">Органы иммунной системы</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Костный мозг (кроветворение, В-лимфоциты), тимус (Т-лимфоциты), селезенка (иммунитет, депо крови).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">84</span><span class="q-title">Лимфа: образование, состав, свойства</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Из тканевой жидкости. Меньше белков, есть лимфоциты. Функции: дренаж, транспорт жиров, иммунитет.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">85</span><span class="q-title">Рефлекс и рефлекторная дуга</span><span class="q-toggle">+</span></div><div class="q-answer"><p>5 звеньев: рецептор, афферентный путь, нервный центр, эфферентный путь, эффектор.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">86</span><span class="q-title">Спинной мозг</span><span class="q-toggle">+</span></div><div class="q-answer"><p>В позвоночном канале до L1-L2. Серое вещество (рога), белое (пути). 31 сегмент. Оболочки: твердая, паутинная, мягкая.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">87</span><span class="q-title">Продолговатый мозг</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Жизненно важные центры (дыхание, сердце, сосуды). Защитные рефлексы.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">88</span><span class="q-title">Задний мозг</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Мост и мозжечок (координация, равновесие, тонус).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">89</span><span class="q-title">Средний мозг</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Четверохолмие, красное ядро (тонус), черное вещество.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">90</span><span class="q-title">Промежуточный мозг</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Таламус (чувствительность), гипоталамус (гомеостаз, эмоции, обмен).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">91</span><span class="q-title">Конечный мозг</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Кора (высшая НД), базальные ядра, белое вещество.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">92</span><span class="q-title">Оболочки головного мозга. Ликвор</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Твердая (синусы), паутинная, мягкая. Ликвор — защита и обмен.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">93</span><span class="q-title">Типы ВНД</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Сангвиник, холерик, флегматик, меланхолик (по Павлову).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">94</span><span class="q-title">Спинномозговые нервы</span><span class="q-toggle">+</span></div><div class="q-answer"><p>31 пара. Сплетения: шейное, плечевое, поясничное, крестцовое.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">95</span><span class="q-title">Черепные нервы I-VI</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Обонятельный, зрительный, глазодвигательный, блоковой, тройничный, отводящий.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">96</span><span class="q-title">Черепные нервы VII-XII</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Лицевой, преддверно-улитковый, языкоглоточный, блуждающий, добавочный, подъязычный.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">97</span><span class="q-title">Симпатическая ВНС</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Мобилизация (стресс). Учащение пульса, расширение зрачков и бронхов.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">98</span><span class="q-title">Парасимпатическая ВНС</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Покой, пищеварение, замедление пульса, сужение зрачков.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">99</span><span class="q-title">Орган зрения</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Оболочки: фиброзная, сосудистая, сетчатка. Хрусталик, стекловидное тело. Вспомогательный аппарат.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">100</span><span class="q-title">Орган слуха и равновесия</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Наружное (раковина, проход), среднее (косточки, труба), внутреннее (улитка, полукружные каналы).</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">101</span><span class="q-title">Орган вкуса и обоняния</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Вкусовые почки языка. Обонятельные рецепторы в верхнем носовом ходе.</p></div></div>
+  <div class="q-card"><div class="q-header"><span class="q-number">102</span><span class="q-title">Кожа и ее железы</span><span class="q-toggle">+</span></div><div class="q-answer"><p>Эпидермис, дерма, гиподерма. Потовые (терморегуляция) и сальные (смазка) железы.</p></div></div>
 
   </main>
-    <!-- РАЗДЕЛ 9 (Продолжение) -->
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">51</span><span class="q-title">Охарактеризуйте обмен жиров. Аргументируйте физиологическое значение, суточную потребность в жирах.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Физиологическое значение:</strong> энергетическая (1 г = 9,3 ккал, самый калорийный), пластическая (входят в состав мембран клеток), защитная (механическая защита органов), теплоизоляционная (подкожная жировая клетчатка), депонирующая (запас энергии), регуляторная (жирорастворимые витамины).</p>
-      <p><strong>Этапы:</strong> в тонкой кишке жиры эмульгируются желчью и расщепляются липазой до жирных кислот и глицерина. Всасываются в лимфу (в виде хиломикронов), поступают в кровь. Откладываются в жировое депо или используются тканями. В печени окисляются.</p>
-      <p><strong>Суточная потребность:</strong> 70–80 г для взрослого, из них 30% должны составлять растительные масла (источники незаменимых жирных кислот).</p>
-      <p><strong>Аргументация:</strong> Незаменимые жирные кислоты (линолевая, линоленовая) не синтезируются в организме, их недостаток нарушает синтез простагландинов и функции мембран.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">52</span><span class="q-title">Охарактеризуйте солевой и водный обмен. Аргументируйте значение минеральных солей. Раскройте роль микроэлементов (железа, йода) в жизнедеятельности организма.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Водно-солевой обмен:</strong> совокупность процессов поступления, распределения и выделения воды и минеральных веществ. Вода составляет 60% массы тела (40% внутриклеточная, 20% внеклеточная).</p>
-      <p><strong>Минеральные вещества:</strong> Макроэлементы (Na, K, Ca, Mg, Cl) — регулируют осмотическое давление, возбудимость, свертывание крови, структуру костей. Микроэлементы (Fe, I, Cu, Zn) — входят в состав ферментов и гормонов.</p>
-      <p><strong>Железо:</strong> входит в состав гемоглобина и дыхательных ферментов. Потребность 12–15 мг/сут. Недостаток вызывает железодефицитную анемию.</p>
-      <p><strong>Йод:</strong> необходим для синтеза гормонов щитовидной железы. Потребность ~0,15–0,2 мг/сут. Недостаток приводит к эндемическому зобу (увеличение щитовидной железы).</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">53</span><span class="q-title">Дайте сравнительную характеристику витаминов: суточная потребность, источники содержания, гиповитаминозы и гипервитаминозы. Раскройте их биологическую роль.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Витамины</strong> — низкомолекулярные органические вещества, необходимые в микродозах. Входят в состав ферментов (коферменты).</p>
-      <p><strong>Жирорастворимые (A, D, E, K):</strong> накапливаются в организме, возможны гипервитаминозы.</p>
-      <ul>
-        <li><strong>A (ретинол):</strong> зрение, иммунитет. Гиповитаминоз — «куриная слепота». Гипервитаминоз — токсическое поражение печени.</li>
-        <li><strong>D (кальциферол):</strong> обмен кальция. Гиповитаминоз — рахит у детей. Гипервитаминоз — отложение кальция в сосудах и почках.</li>
-        <li><strong>E (токоферол):</strong> антиоксидант.</li>
-        <li><strong>K (филлохинон):</strong> свертывание крови. Гиповитаминоз — кровоточивость.</li>
-      </ul>
-      <p><strong>Водорастворимые (B, C, P):</strong> не накапливаются, избыток выводится с мочой.</p>
-      <ul>
-        <li><strong>B1 (тиамин):</strong> нервная система. Гиповитаминоз — бери-бери.</li>
-        <li><strong>B12:</strong> кроветворение. Гиповитаминоз — анемия.</li>
-        <li><strong>C (аскорбиновая кислота):</strong> иммунитет, синтез коллагена. Гиповитаминоз — цинга. Гипервитаминоз — камни в почках.</li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- РАЗДЕЛ 10 -->
-  <div class="section-title" id="s10">Эндокринная система</div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">54</span><span class="q-title">Дайте общую характеристику эндокринных желез. Раскройте их роль в организме. Дайте понятие о гормонах.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Эндокринные железы</strong> — органы, выделяющие гормоны непосредственно в кровь (нет выводных протоков).</p>
-      <p><strong>Гормоны</strong> — биологически активные вещества, действующие на клетки-мишени. Свойства: высокая активность, специфичность, дистантное действие.</p>
-      <p><strong>Роль:</strong> регуляция обмена веществ, роста и развития, репродукции, адаптации к стрессу, поддержание гомеостаза.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">55</span><span class="q-title">Охарактеризуйте щитовидную и паращитовидную железы: положение, строение, гормоны и их действие на организм, гипофункция и гиперфункция.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Щитовидная:</strong> на шее, фолликулы. Гормоны: тироксин (T4), трийодтиронин (T3) — регулируют обмен, рост; кальцитонин — снижает кальций в крови.</p>
-      <ul>
-        <li><strong>Гипофункция:</strong> микседема (взрослые), кретинизм (дети).</li>
-        <li><strong>Гиперфункция:</strong> базедова болезнь (тахикардия, пучеглазие, похудание).</li>
-      </ul>
-      <p><strong>Паращитовидные:</strong> на задней поверхности щитовидной. Гормон паратгормон — повышает кальций в крови.</p>
-      <ul>
-        <li><strong>Гипофункция:</strong> тетания (судороги).</li>
-        <li><strong>Гиперфункция:</strong> остеопороз.</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">56</span><span class="q-title">Охарактеризуйте гипофиз: положение, строение, гормоны и их действие на организм, гипофункция и гиперфункция.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Положение:</strong> в турецком седле клиновидной кости.</p>
-      <p><strong>Строение:</strong> аденогипофиз (передняя доля), нейрогипофиз (задняя доля).</p>
-      <p><strong>Гормоны передней доли:</strong> СТГ (рост), пролактин, ТТГ, АКТГ, ФСГ, ЛГ. <strong>Задней доли:</strong> вазопрессин (АДГ — реабсорбция воды), окситоцин (сокращение матки).</p>
-      <p><strong>Нарушения:</strong> Гипофункция СТГ — карликовость. Гиперфункция — гигантизм (у детей), акромегалия (у взрослых). Недостаток АДГ — несахарный диабет.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">57</span><span class="q-title">Охарактеризуйте вилочковую железу и эпифиз: положение, строение, гормоны и их действие на организм, гипофункция и гиперфункция.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Тимус (вилочковая):</strong> переднее средостение. Гормоны: тимозин, тимопоэтин. Функция: созревание Т-лимфоцитов (иммунитет). Атрофируется к 16 годам.</p>
-      <p><strong>Эпифиз (шишковидное тело):</strong> над средним мозгом. Гормоны: серотонин (днем), мелатонин (ночью). Регулирует биоритмы (сон/бодрствование), тормозит половое развитие.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">58</span><span class="q-title">Охарактеризуйте надпочечники: положение, строение, гормоны и их действие на организм, гипофункция и гиперфункция.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Положение:</strong> над почками. <strong>Строение:</strong> корковое и мозговое вещество.</p>
-      <p><strong>Гормоны коры:</strong></p>
-      <ul>
-        <li>Минералокортикоиды (альдостерон) — задерживают Na, выводят K.</li>
-        <li>Глюкокортикоиды (кортизол) — повышают глюкозу, противовоспалительное действие.</li>
-        <li>Андрогены и эстрогены.</li>
-      </ul>
-      <p><strong>Гормоны мозгового слоя:</strong> адреналин, норадреналин (мобилизация при стрессе).</p>
-      <p><strong>Нарушения:</strong> Гипофункция — аддисонова болезнь. Гиперфункция — синдром Иценко-Кушинга.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">59</span><span class="q-title">Охарактеризуйте эндокринную часть поджелудочной железы: положение, строение, гормоны и их действие на организм, гипофункция.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Строение:</strong> островки Лангерганса. Альфа-клетки вырабатывают глюкагон (повышает сахар), бета-клетки — инсулин (снижает сахар).</p>
-      <p><strong>Гипофункция:</strong> сахарный диабет (недостаток инсулина, гипергликемия, появление сахара в моче, жажда).</p>
-    </div>
-  </div>
-
-  <!-- РАЗДЕЛ 11 -->
-  <div class="section-title" id="s11">Кровь</div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">60</span><span class="q-title">Дайте характеристику крови: состав и свойства крови. Опишите функции крови.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Состав:</strong> плазма (55-60%) и форменные элементы (40-45%).</p>
-      <p><strong>Свойства:</strong> pH 7,35-7,47. Объем: у мужчин 5 л, у женщин 4,5 л.</p>
-      <p><strong>Функции:</strong> транспортная (дыхательная, питательная, выделительная), гомеостатическая, регуляторная (гормоны), терморегуляторная, защитная.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">61</span><span class="q-title">Дайте общую характеристику форменных элементов крови: особенности строения, количество, функции.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <ul>
-        <li><strong>Эритроциты:</strong> безъядерные, двояковогнутые. Норма: муж 4-5х10¹²/л, жен 3,7-4,7х10¹²/л. Функция: транспорт O₂ (гемоглобин).</li>
-        <li><strong>Лейкоциты:</strong> ядерные, способны к фагоцитозу. Норма: 4-9х10⁹/л. Функция: защита (иммунитет).</li>
-        <li><strong>Тромбоциты:</strong> безъядерные пластинки. Норма: 180-320х10⁹/л. Функция: свертывание крови.</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">62</span><span class="q-title">Дайте характеристику свертывания крови: сущность, стадии свертывания. Оцените роль противосвертывающей системы.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Сущность:</strong> превращение растворимого фибриногена в нерастворимый фибрин.</p>
-      <p><strong>Стадии:</strong> 1) Образование протромбиназы. 2) Образование тромбина. 3) Образование фибрина.</p>
-      <p><strong>Противосвертывающая система:</strong> гепарин (тормозит свертывание), фибринолизин (растворяет тромб).</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">63</span><span class="q-title">Дайте характеристику групп крови. Оцените роль резус-фактора при переливании крови.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Группы (система AB0):</strong> I (0) — нет агглютиногенов; II (A); III (B); IV (AB).</p>
-      <p><strong>Резус-фактор:</strong> белок на эритроцитах (у 85% людей). При переливании резус-положительной крови резус-отрицательному человеку возникают антитела и гемолиз (разрушение эритроцитов). При беременности возможен резус-конфликт.</p>
-    </div>
-  </div>
-
-  <!-- РАЗДЕЛ 12 -->
-  <div class="section-title" id="s12">Сердечно-сосудистая система</div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">64</span><span class="q-title">Дайте общую характеристику сердечно-сосудистой системы. Выделите особенности в строении артерий, вен, капилляров.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Артерии:</strong> несут кровь от сердца. Стенка толстая, много эластина и мышц (выдерживают давление).</p>
-      <p><strong>Вены:</strong> несут кровь к сердцу. Стенка тоньше, есть клапаны (препятствуют обратному току).</p>
-      <p><strong>Капилляры:</strong> один слой эндотелия. Обеспечивают обмен веществ между кровью и тканями.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">65</span><span class="q-title">Охарактеризуйте сердце: положение, строение стенки сердца, камеры и клапаны сердца, функция.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Положение:</strong> в переднем средостении. <strong>Стенка:</strong> эндокард, миокард (мышца), эпикард. Снаружи перикард.</p>
-      <p><strong>Камеры:</strong> 2 предсердия, 2 желудочка. <strong>Клапаны:</strong> створчатые (трехстворчатый и митральный) — между предсердиями и желудочками; полулунные (аортальный и легочный) — на выходе из желудочков.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">66</span><span class="q-title">Дайте характеристику кровоснабжения сердца. Опишите границы сердца.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Кровоснабжение:</strong> правая и левая венечные (коронарные) артерии, отходят от аорты. Кровоток происходит в диастолу.</p>
-      <p><strong>Границы:</strong> верхушка в 5-м межреберье слева. Правая граница — на 1-2 см вправо от грудины.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">67</span><span class="q-title">Дайте характеристику фаз сердечного цикла.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p>Цикл = 0,8 с.</p>
-      <ul>
-        <li><strong>Систола предсердий</strong> (0,1 с) — кровь идет в желудочки.</li>
-        <li><strong>Систола желудочков</strong> (0,33 с) — створчатые клапаны закрыты, полулунные открыты.</li>
-        <li><strong>Диастола</strong> (0,4 с) — общая пауза.</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">68</span><span class="q-title">Охарактеризуйте тоны сердца: виды, причины образования, точки выслушивания на передней грудной стенке.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>I тон (систолический):</strong> захлопывание створчатых клапанов. Точки: верхушка, мечевидный отросток.</p>
-      <p><strong>II тон (диастолический):</strong> захлопывание полулунных клапанов. Точки: 2-е межреберье справа и слева от грудины.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">69</span><span class="q-title">Дайте характеристику проводящей системы сердца. Оцените роль автоматии сердца.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Проводящая система:</strong> синоатриальный узел (главный водитель ритма), атриовентрикулярный узел, пучок Гиса, волокна Пуркинье.</p>
-      <p><strong>Автоматия:</strong> способность сердца генерировать импульсы самостоятельно, без участия нервной системы.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">70</span><span class="q-title">Дайте характеристику малого круга кровообращения: легочной ствол, легочные артерии и их ветви, легочные вены.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p>Начинается в правом желудочке (легочный ствол) → легочные артерии → капилляры легких (газообмен) → легочные вены → левое предсердие.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">71</span><span class="q-title">Охарактеризуйте артерии большого круга кровообращения: аорта и ее ветви.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Аорта:</strong> восходящая часть, дуга, нисходящая (грудная и брюшная).</p>
-      <p><strong>Ветви дуги:</strong> плечеголовной ствол, левая общая сонная, левая подключичная.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">72</span><span class="q-title">Охарактеризуйте артерии шеи и головы: общая сонная артерия, наружная и внутренняя сонные артерии и их ветви.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Общая сонная</strong> делится на наружную (кровоснабжает лицо, шею, язык) и внутреннюю (мозг, глаз). Также важны позвоночные артерии.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">73</span><span class="q-title">Охарактеризуйте артерии верхней конечности.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p>Подключичная → подмышечная → плечевая → лучевая и локтевая. На кисти образуют ладонные дуги.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">74</span><span class="q-title">Охарактеризуйте грудную аорту: положение, париетальные и висцеральные ветви.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p>Париетальные — межреберные, диафрагмальные. Висцеральные — бронхиальные, пищеводные, перикардиальные.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">75</span><span class="q-title">Охарактеризуйте брюшную аорту: положение, париетальные и висцеральные ветви.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p>Непарные висцеральные: чревный ствол (печень, селезенка, желудок), верхняя и нижняя брыжеечные (кишечник). Парные: почечные, надпочечниковые.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">76</span><span class="q-title">Охарактеризуйте общую подвздошную артерию, внутреннюю подвздошную артерию и ее ветви.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p>Общая подвздошная делится на наружную (идет в ногу) и внутреннюю (кровоснабжает органы малого таза: мочевой пузырь, прямую кишку, матку).</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">77</span><span class="q-title">Охарактеризуйте артерии нижней конечности.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p>Бедренная → подколенная → передняя и задняя большеберцовые. На стопе образуют дуги.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">78</span><span class="q-title">Охарактеризуйте верхнюю полую вену, ее притоки.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p>Образуется из слияния правой и левой плечеголовных вен. Собирает кровь от головы, шеи, верхних конечностей и грудной клетки.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">79</span><span class="q-title">Охарактеризуйте нижнюю полую вену: положение, образование.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p>Образуется из общих подвздошных вен на уровне IV поясничного позвонка. Собирает кровь от нижних конечностей, таза и органов брюшной полости.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">80</span><span class="q-title">Дайте характеристику воротной вены: положение, притоки.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p>Собирает кровь от всех непарных органов брюшной полости (кишечник, селезенка, желудок) и несет ее в печень для очистки.</p>
-    </div>
-  </div>
-
-  <!-- РАЗДЕЛ 13 -->
-  <div class="section-title" id="s13">Лимфатическая система</div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">81</span><span class="q-title">Охарактеризуйте лимфатические протоки: формирование, положение, области лимфооттока.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p>Грудной проток (самый крупный, собирает лимфу от всего тела, кроме правой половины головы и груди). Правый лимфатический проток (от правой руки, груди, головы).</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">82</span><span class="q-title">Охарактеризуйте лимфатические узлы: строение, функции, основные группы лимфатических узлов.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p>Бобовидные образования. Функции: фильтрация лимфы, иммунная (созревание лимфоцитов). Группы: подмышечные, паховые, шейные, поднижнечелюстные.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">83</span><span class="q-title">Охарактеризуйте органы иммунной системы: костный мозг, селезенку, тимус.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Костный мозг:</strong> образование клеток крови. <strong>Тимус:</strong> созревание Т-лимфоцитов. <strong>Селезенка:</strong> депо крови, очистка, иммунная функция.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">84</span><span class="q-title">Дайте характеристику лимфы: образование, состав и свойства. Выделите функции лимфатической системы.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Лимфа:</strong> прозрачная жидкость, образуется из тканевой жидкости. Содержит лимфоциты, меньше белка, чем плазма. Функции: возврат жидкости в кровь, транспорт жиров, иммунитет.</p>
-    </div>
-  </div>
-
-  <!-- РАЗДЕЛ 14 -->
-  <div class="section-title" id="s14">Нервная система</div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">85</span><span class="q-title">Дайте характеристику рефлекса и рефлекторной дуги. Опишите звенья рефлекторной дуги.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Рефлекс:</strong> ответная реакция организма на раздражение с участием ЦНС.</p>
-      <p><strong>Звенья дуги:</strong> 1) Рецептор. 2) Чувствительный (афферентный) путь. 3) Нервный центр в ЦНС. 4) Двигательный (эфферентный) путь. 5) Рабочий орган.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">86</span><span class="q-title">Охарактеризуйте спинной мозг: внешнее и внутреннее строение, положение. Дайте характеристику оболочек спинного мозга.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Положение:</strong> в позвоночном канале. <strong>Строение:</strong> серое вещество (в виде бабочки, передние, задние, боковые рога) и белое вещество (проводящие пути). 31 сегмент.</p>
-      <p><strong>Оболочки:</strong> твердая, паутинная, мягкая. В подпаутинном пространстве — ликвор (спинномозговая жидкость).</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">87</span><span class="q-title">Охарактеризуйте продолговатый мозг: топография, строение, функции.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Функции:</strong> жизненно важные центры (дыхательный, сосудодвигательный, сердечный), защитные рефлексы (кашель, чихание, рвота, глотание).</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">88</span><span class="q-title">Охарактеризуйте задний мозг: топография, строение, функции.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p>Включает мост и мозжечок. <strong>Мозжечок</strong> отвечает за координацию движений, равновесие и тонус мышц.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">89</span><span class="q-title">Охарактеризуйте средний мозг: топография, строение, функции.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p>Включает четверохолмие (ориентировочные рефлексы на свет/звук), красное ядро (тонус мышц), черную субстанцию (движения).</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">90</span><span class="q-title">Охарактеризуйте промежуточный мозг: таламус, эпиталамус, метаталамус, гипоталамус. Опишите топографию, строение и функции.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Таламус:</strong> центр чувствительности. <strong>Гипоталамус:</strong> высший центр вегетативной регуляции (обмен, температура, жажда, эмоции). <strong>Эпиталамус:</strong> эпифиз.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">91</span><span class="q-title">Охарактеризуйте конечный мозг: кора мозга, базальные ядра, белое вещество.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Кора:</strong> высший отдел ЦНС (сознание, речь, мышление). Имеет борозды и извилины, доли. <strong>Базальные ядра:</strong> регуляция движений.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">92</span><span class="q-title">Дайте характеристику оболочек головного мозга. Опишите состав, свойства и функции спинномозговой жидкости.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Оболочки:</strong> твердая (с венозными синусами), паутинная, мягкая. <strong>Ликвор:</strong> прозрачная жидкость, защищает мозг от толчков, участвует в обмене веществ.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">93</span><span class="q-title">Охарактеризуйте типы высшей нервной деятельности.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p>По Павлову: Сангвиник (сильный, уравновешенный, подвижный), Холерик (сильный, неуравновешенный), Флегматик (сильный, инертный), Меланхолик (слабый тип).</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">94</span><span class="q-title">Дайте характеристику спинномозговых нервов. Охарактеризуйте сплетения: формирование, положение, ветви, области иннервации.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p>31 пара. Образуются из передних (двигательных) и задних (чувствительных) корешков. Сплетения: шейное, плечевое, поясничное, крестцовое. Иннервируют кожу и мышцы.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">95</span><span class="q-title">Дайте характеристику І–VІ пары черепных нервов.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <ul>
-        <li>I — обонятельный (чувствительный).</li>
-        <li>II — зрительный (чувствительный).</li>
-        <li>III — глазодвигательный (двигательный).</li>
-        <li>IV — блоковой (двигательный).</li>
-        <li>V — тройничный (смешанный, иннервирует лицо, зубы, жевательные мышцы).</li>
-        <li>VI — отводящий (двигательный, мышца глаза).</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">96</span><span class="q-title">Дайте характеристику VІІ–XІІ пары черепных нервов.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <ul>
-        <li>VII — лицевой (двигательный, мимика).</li>
-        <li>VIII — преддверно-улитковый (слух и равновесие).</li>
-        <li>IX — языкоглоточный (смешанный).</li>
-        <li>X — блуждающий (смешанный, иннервирует внутренние органы).</li>
-        <li>XI — добавочный (двигательный, мышцы шеи).</li>
-        <li>XII — подъязычный (двигательный, мышцы языка).</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">97</span><span class="q-title">Дайте характеристику симпатической части вегетативной нервной системы: центры, ганглии, преганглионарные и постганглионарные волокна, функции.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p>Центры в боковых рогах грудного и поясничного отделов спинного мозга. Мобилизует организм при стрессе («бей или беги»): учащает пульс, расширяет зрачки и бронхи, повышает давление.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">98</span><span class="q-title">Дайте характеристику парасимпатической части вегетативной нервной системы: центры, ганглии, преганглионарные и постганглионарные волокна, функции.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p>Центры в стволе мозга и крестцовом отделе. Восстанавливает гомеостаз в покое: замедляет пульс, сужает зрачки, усиливает пищеварение.</p>
-    </div>
-  </div>
-
-  <!-- РАЗДЕЛ 15 -->
-  <div class="section-title" id="s15">Органы чувств</div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">99</span><span class="q-title">Дайте общую характеристику органа зрения: строение глазного яблока, вспомогательный аппарат глаза.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Глазное яблоко:</strong> 3 оболочки (фиброзная, сосудистая, сетчатка). Внутри: хрусталик, стекловидное тело, водянистая влага.</p>
-      <p><strong>Вспомогательный аппарат:</strong> веки, ресницы, брови, слезный аппарат, глазодвигательные мышцы.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">100</span><span class="q-title">Дайте общую характеристику органа слуха и равновесия: строение наружного, среднего и внутреннего уха.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Наружное:</strong> раковина, слуховой проход, барабанная перепонка.</p>
-      <p><strong>Среднее:</strong> барабанная полость с косточками (молоточек, наковальня, стремечко), евстахиева труба.</p>
-      <p><strong>Внутреннее:</strong> улитка (слух) и полукружные каналы (равновесие).</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">101</span><span class="q-title">Дайте общую характеристику органа вкуса и органа обоняния.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Вкус:</strong> вкусовые почки на языке, воспринимают сладкое, горькое, кислое, соленое.</p>
-      <p><strong>Обоняние:</strong> рецепторы в слизистой оболочке верхнего носового хода.</p>
-    </div>
-  </div>
-
-  <div class="q-card">
-    <div class="q-header"><span class="q-number">102</span><span class="q-title">Охарактеризуйте строение кожи в связи с функцией. Дайте характеристику желез кожи.</span><span class="q-toggle">+</span></div>
-    <div class="q-answer">
-      <p><strong>Строение:</strong> эпидермис (защита), дерма (основа, сосуды, нервы), подкожная жировая клетчатка (теплоизоляция).</p>
-      <p><strong>Железы:</strong> потовые (выделение, терморегуляция), сальные (смазка кожи и волос).</p>
-    </div>
-  </div>
 </div>
-
 <div class="progress" id="progress">0 / 102</div>
-
 <script>
   document.querySelectorAll('.q-header').forEach(header => {
     header.addEventListener('click', () => {
@@ -1278,15 +214,6 @@
       sec.style.display = hasVisible ? '' : 'none';
     });
   });
-  const total = 102;
-  let opened = new Set();
-  document.querySelectorAll('.q-header').forEach((h, i) => {
-    h.addEventListener('click', () => {
-      opened.add(i);
-      document.getElementById('progress').textContent = opened.size + ' / ' + total;
-    });
-  });
 </script>
-
 </body>
 </html>
